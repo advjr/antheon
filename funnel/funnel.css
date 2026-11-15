@@ -139,12 +139,6 @@ body.funnel { opacity: 1; animation: none; }
 .faq-p[hidden] { display: none; }
 @media (max-width: 767px) { .prose .faq-i h3 { font-size: 17px; } .prose .faq-p p { font-size: 16px; } }
 
-/* Founder note */
-.founder { display: flex; gap: 18px; align-items: flex-start; padding: 26px 28px; border: 1px solid var(--border); border-radius: 16px; background: #fff; }
-.founder img { width: 56px; height: 56px; border-radius: 50%; border: 1px solid var(--border); padding: 10px; background: #fff; flex-shrink: 0; }
-.prose .founder p { margin: 0 0 10px; font-size: 18px; }
-.founder .sig { font-size: 15px !important; color: var(--text-muted); margin: 0 !important; }
-@media (max-width: 767px) { .founder { flex-direction: column; padding: 20px; } .prose .founder p { font-size: 16px; } }
 
 /* Final CTA band with the audit form */
 .f-final { padding: 24px 0 96px; }

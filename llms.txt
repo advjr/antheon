@@ -1,17 +1,25 @@
 # Antheon
-> Antheon is a systems and process engineering company. It audits how a business runs, then designs and builds connected systems: custom CRMs, dashboards, process automations and AI-powered workflows. Every project starts with a fixed-fee, scoped Systems Audit.
+> Antheon is a systems and process engineering company. It audits how a business runs, then designs and builds connected systems: custom CRMs, dashboards, process automations, AI-powered workflows and the websites that feed them. Antheon works fully remotely with clients abroad. Every project starts with a free, 30-minute Systems Audit call.
 
-## Services
+## Key facts
+- What Antheon builds: custom CRMs, dashboards, process automation, AI workflows, custom tools, process and SOP engineering, and websites connected to those systems.
+- How it works: Audit, Design, Build, Optimise.
+- Ways to engage: Systems Audit (free, 30-minute call), System Build (custom, quoted after the audit), Ongoing Partner (monthly retainer).
+- Ownership: everything Antheon builds lives in the client's own accounts and is documented, with no lock-in.
+- AI: applied only where it saves real time inside a workflow. The tour operator dashboard's AI assistant reads data but cannot change it.
+- Replies: between 8 AM and 10 PM Philippine Time (GMT+8).
+
+## Pages
+- [Home](https://www.antheonph.com/): what Antheon does, capabilities, process, engagements and FAQ.
 - [Tour operator CRM dashboard](https://www.antheonph.com/tour-operator-crm-dashboard.htm): one live screen for tour and travel businesses with six tabs (Overview, Pipeline, Departures, Travellers, Inbox, Insights), alerts, automations and a read-only AI assistant. Built for a tour company in Australia.
-- [Systems Audit, System Build, Ongoing Partner](https://www.antheonph.com/#engagements): how engagements are structured.
-- [How Antheon works](https://www.antheonph.com/#process): Audit, Design, Build, Optimise.
-
-## Writing
+- [Projects](https://www.antheonph.com/projects/index.html): selected client builds.
+- [Blog](https://www.antheonph.com/blog/): field notes on CRMs, automation and AI.
 - [Your whole company on one screen](https://www.antheonph.com/blog/your-whole-company-on-one-screen.htm): how the tour company dashboard was built.
+- [Privacy policy](https://www.antheonph.com/privacy.htm)
 
 ## Demo
 - [Travelz CRM demo](https://www.antheonph.com/projects/travelz-crm/index.html): a working copy of the tour operator dashboard with sample data for a fictional company.
 
 ## Contact
 - Email: dev@antheonph.com
-- Book a Systems Audit: https://www.antheonph.com/tour-operator-crm-dashboard.htm#book
+- Book a free Systems Audit: https://www.antheonph.com/tour-operator-crm-dashboard.htm#book or https://www.antheonph.com/#contact

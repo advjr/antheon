@@ -1,0 +1,43 @@
+# antheonph.com
+# Everything public is open to search engines and AI assistants.
+# Internal and client folders are excluded from crawling. This is not access control:
+# anything truly private must also be protected by a password or removed from the site.
+
+User-agent: *
+Allow: /
+Disallow: /agents/
+Disallow: /client/
+Disallow: /initial/
+Disallow: /tools/
+Disallow: /marketing/
+Disallow: /e-profile/
+Disallow: /dashboard/indielanephotography
+Disallow: /dashboard/project/
+Disallow: /proposal.html
+Disallow: /private-office-licence-agreement.html
+Disallow: /tour-operator-crm-dashboard-thank-you.htm
+
+# AI assistants and AI search (named explicitly so the intent is clear)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /agents/
+Disallow: /client/
+Disallow: /initial/
+Disallow: /tools/
+Disallow: /marketing/
+Disallow: /e-profile/
+Disallow: /dashboard/indielanephotography
+Disallow: /dashboard/project/
+Disallow: /proposal.html
+Disallow: /private-office-licence-agreement.html
+Disallow: /tour-operator-crm-dashboard-thank-you.htm
+
+Sitemap: https://www.antheonph.com/sitemap.xml

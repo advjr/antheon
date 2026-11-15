@@ -15,61 +15,45 @@ Branch: `funnel/tour-operator-crm` (committed locally, **not pushed**).
 
 ---
 
-## 1. Confirm before publishing
+## 1. Status of placeholders (updated 16 Nov 2026)
 
-Every placeholder is a yellow `<mark class="ph">` on the page, so it is easy to spot. After replacing them, delete the marks and run `python funnel/sync_faq_schema.py` so the FAQ schema matches.
+All yellow placeholders are resolved on both funnel pages.
 
-**Offer and process**
-- [ ] Audit fee (hero microcopy logic, "What is a Systems Audit?", FAQ 1, final band)
-- [ ] Audit call length and format (definition block, thank-you page)
-- [ ] Whether the audit includes a mock-up of the buyer's own one-screen view (hero microcopy)
-- [ ] Reply time after a request, for example "one business day" (final band, thank-you page)
-- [ ] Rough duration of each step: Audit, Design, Build (steps 01 to 03)
-- [ ] Typical audit and build timeline (FAQ 2)
+| Item | Resolution |
+|---|---|
+| Audit fee | Free. The CTA is now "Book My Free Systems Audit", and the homepage pricing card, FAQ and schema say free too |
+| Call length | 30 minutes |
+| Reply time | Between 8 AM and 10 PM Philippine Time (GMT+8), on the funnel, thank-you page, homepage contact section and privacy page |
+| Location | Removed. The pages say Antheon works fully remotely |
+| Founder note | Section removed (no name or photo) |
+| Step timings | Audit: "Free, one 30-minute call". Design and Build: "Timeline set in your build scope". Optimise: "Ongoing, optional" |
+| Platforms, hosting, newsletter wording | Rephrased so nothing unconfirmed is claimed |
+| Real result | **Held.** An HTML comment in the Real example section marks where one client-approved result goes |
 
-**Facts about Antheon**
-- [ ] Location wording and markets served (Quick Answer, FAQ 10). The site only implies the Philippines (+63 WhatsApp, `en_PH`)
-- [ ] Meeting hours or time zones for Australian clients (FAQ 10)
-- [ ] Hosting arrangement for dashboard builds (FAQ 4)
-- [ ] Booking and payment platforms Antheon can connect (FAQ 3)
-- [ ] Founder note: real name and photo, or keep it signed "Antheon". You removed your name from the blog byline on 11 Nov, so the default is the Antheon logo
-
-**Proof**
-- [ ] Platforms connected in the Australian build, if they can be named (Real example)
-- [ ] **PROOF NEEDED:** one real result (hours saved per week, enquiry response time, overdue payments caught) with the client's written permission. Until then the section describes what was built and makes no result claims
-
-**Privacy and data**
-- [ ] Whether funnel contacts in MailerLite also receive newsletters (form privacy line). If they do, say so plainly, and add an unticked opt-in if consent is required in your markets
-- [ ] **Create `privacy.htm`.** It does not exist yet and both pages link to it. Do not publish with a broken privacy link
-- [ ] Create MailerLite custom fields `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `referrer` and `landing_page`, or MailerLite will silently drop them
-- [ ] The form reuses the homepage's field mapping: interest goes into `fields[last_name]` and the tools answer into `fields[country]`. Consider renaming those MailerLite fields so the data is readable
-
-**Tracking**
-- [ ] Replace `GTM-XXXXXXX` (both pages, head and noscript)
+**Still open**
+- [ ] Replace `GTM-XXXXXXX` on every page (homepage, funnel, thank-you, privacy, blog)
+- [ ] Create MailerLite custom fields `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `referrer` and `landing_page`
+- [ ] Privacy policy defaults I chose: enquiries kept for up to 24 months, privacy requests answered within 30 days. Change them if you prefer, and have the policy reviewed by a lawyer if you take on regulated clients
+- [ ] Create the 1200x1200 OG image (section 7)
+- [ ] Homepage trust strip shows Meridian Travel, Stonecroft Builders and Pulse Health Partners logos. If any of these are not real clients, remove them: invented client logos break the site's honesty and hurt trust signals for search and AI
+- [ ] Add real `sameAs` profile URLs (LinkedIn, Instagram, Facebook) to the homepage Organization schema when the profiles exist. The generic placeholders were removed
 
 ## 2. Decisions I made (please check)
 
 - **Booking is a request, not a calendar booking.** The site has no calendar tool, so I reused the existing MailerLite form as asked. The CTA says "Book My Systems Audit" and the thank-you page says the request is in and that you reply with times. If you add Calendly, Cal.com or Google appointment slots later, put the link on the thank-you page. It is the single biggest upgrade available (see section 8).
-- **Not "Free".** The homepage lists the Systems Audit as "Fixed / scoped", so the CTA is "Book My Systems Audit", not "Book My Free Systems Audit".
-- **Process steps follow the site, not the blog.** The homepage publishes Audit, Design, Build, Optimise. The blog uses Discovery, Connect, Build, Grow. The funnel uses the homepage version. Consider aligning the blog later; it is outside the minimal blog edit.
+- **Free audit everywhere.** The audit is free and 30 minutes, so the homepage pricing card ("Free / 30-minute call"), the homepage FAQ (new "Is the Systems Audit free?" question) and the schema now match the funnel.
+- **One process name everywhere.** The blog's steps were renamed from Discovery, Connect, Build, Grow to Audit, Design, Build, Optimise, matching the homepage and the funnel.
 - **The video loads only on click.** The hero shows the same cover image and the same "CRM walkthrough · Open the live demo" pill linking to the demo in a new tab, as on the blog. The blog's auto-fade to video after 3 seconds is not used here, because the brief asks for a click-to-play facade so nothing heavy loads before the visitor asks. The video plays muted, with controls, in the "What does it look like in practice?" section.
-- **Canonical uses `www`.** `antheonph.com` 308-redirects to `www.antheonph.com`, but the existing pages' canonical tags use the bare domain. The funnel, sitemap and llms.txt use `www`. Recommend updating the other pages' canonicals to `www` too, so canonicals do not point at a redirect.
-- **No `sameAs`.** The homepage schema lists generic `linkedin.com`, `instagram.com` and `facebook.com` URLs, which are not real profiles. They are left out here. Add your real profile URLs to both pages.
+- **Canonical uses `www` site-wide.** `antheonph.com` 308-redirects to `www.antheonph.com`, so every canonical, `og:url` and schema URL on the homepage, blog, projects and new pages now uses `www`.
+- **No `sameAs`.** The homepage schema listed generic `linkedin.com`, `instagram.com` and `facebook.com` URLs, which are not real profiles, so they were removed.
 - **No consent banner on the site.** GTM is loaded the same way as on the rest of the site. If you run ads to EU or UK visitors, configure Consent Mode (default denied) in GTM before adding the Meta Pixel. Australia's Privacy Act does not require an opt-in banner for analytics, but the privacy policy should mention cookies and analytics.
 
-## 3. Crawlers, sitemap and llms.txt
+## 3. Crawlers, sitemap, llms.txt and privacy
 
-- **robots.txt does not exist.** All crawlers, including GPTBot, ClaudeBot, PerplexityBot and Google-Extended, are currently allowed by default. Recommended (not added, needs your approval):
-  ```
-  User-agent: *
-  Allow: /
-  Disallow: /client/
-  Disallow: /e-profile/
-  Sitemap: https://www.antheonph.com/sitemap.xml
-  ```
-  Adjust the `Disallow` lines to whichever folders should stay private. A robots.txt is not access control, so anything truly private needs a password, not just a Disallow.
-- **sitemap.xml** is new. It lists the homepage, the funnel, the blog and the article. Submit it in Google Search Console after publishing.
-- **llms.txt** is new, with a short site summary for AI assistants.
+- **robots.txt (new):** allows all crawlers, names the AI crawlers explicitly (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot, Google-Extended, Applebot-Extended), excludes internal and client folders and the thank-you page, and points to the sitemap. Excluding a folder in robots.txt does not protect it: `/client/`, `/proposal.html` and `/private-office-licence-agreement.html` are still reachable by anyone with the link.
+- **sitemap.xml (new):** home, funnel, projects, blog, the article and the privacy page. The Travelz demo is `noindex` (sample data), so it is not listed. Submit the sitemap in Google Search Console after publishing.
+- **llms.txt (new):** a site summary with key facts (free 30-minute audit, process, engagements, ownership, reply hours) and links.
+- **privacy.htm (new):** a plain-language policy matching what the site really uses (MailerLite forms, Google Tag Manager and Analytics, Vercel hosting, Google Fonts, WhatsApp, browser storage in the demo). Linked from the footers of the homepage, blog pages, funnel, thank-you page and the forms.
 
 ## 4. Keyword and question map
 
@@ -135,9 +119,8 @@ Every event is a `dataLayer.push`. GTM maps them to GA4 and Meta. The existing s
 | `blog/images/ceo-one-screen-crm-dashboard.jpg` (+ `-sm.jpg` 640x360) | 1536x864 | Hero cover, preloaded as the LCP image | Existing, reused unchanged |
 | `blog/media/travelz-crm-walkthrough-poster.jpg` | 1600x900 | Click-to-play poster in "What does it look like in practice?", lazy-loaded | New, a still frame from the existing video (real product, not generated) |
 | `blog/media/travelz-crm-walkthrough.mp4` | 1600x900, 59 s, 3.7 MB | Loads only after the visitor presses play | Existing |
-| `asset/Ann.png` | 40x34 (header), 56x56 (founder note) | Logo | Existing |
+| `asset/Ann.png` | 40x34 (header) | Logo | Existing |
 | `asset/og-tour-operator-crm-dashboard.jpg` | **1200x1200** | Open Graph and WhatsApp previews | **To create.** The page uses the 1536x864 cover until then |
-| Founder photo (optional) | 112x112 (2x of 56) | Founder note | **To provide** if you choose to show it |
 
 **OG image (1200x1200).** Build it in Figma or Canva from real assets rather than generating a fake interface:
 - **Layout:** top 45 percent dark ink `#1A1230` with a soft violet `#9333EA` to blue `#3B82F6` glow in the corners (same as the site's CTA band). Headline in Instrument Serif, white, 84 to 96 px: "See your whole tour business on one screen". The Antheon AN logo sits top left.
@@ -146,7 +129,6 @@ Every event is a `dataLayer.push`. GTM maps them to GA4 and Meta. The existing s
 
 If you want an AI-generated background only, use this prompt: *"Abstract dark background for a software product banner, deep navy-violet #1A1230 base, soft out-of-focus violet #9333EA glow top left and blue #3B82F6 glow bottom right, subtle grain, calm and premium, no objects, no text, no people, 1:1 aspect ratio."* Negative prompt: *"text, letters, logos, UI, people, faces, busy patterns, neon, lens flare, stock photo look"*.
 
-**Founder photo (optional) prompt:** not recommended to generate. Use a real photo, because an AI headshot on a "real engineer" note would break the page's honesty rule.
 
 ## 8. QA results (self-review)
 
@@ -154,7 +136,7 @@ If you want an AI-generated background only, use this prompt: *"Abstract dark ba
 |---|---|
 | Same cover image, pill and demo link as the blog | Pass (same files, same `cover-demo` markup, opens in a new tab) |
 | Looks like the same site | Pass (loads `blog/blog.css`, same fonts, buttons, takeaways card, tables, CTA band, footer) |
-| One H1, question H2s | Pass: 1 H1, 6 of 10 H2s are questions (60 percent) |
+| One H1, question H2s | Pass: 1 H1, 5 of 9 H2s are questions (56 percent; the founder section was removed) |
 | Quick Answer in the first 200 words, real HTML | Pass |
 | Definition blocks (CRM dashboard, command centre, pipeline, departure checklist, Systems Audit) | Pass |
 | Tab table and alert table as real HTML tables | Pass |
@@ -175,7 +157,7 @@ If you want an AI-generated background only, use this prompt: *"Abstract dark ba
 | Genuineness: no countdowns, fake scarcity, testimonials, logos, stars or invented stats | Pass |
 | Events fire once each; `booking_complete` only on the thank-you page after a real submit | Pass (tested, including refresh) |
 | Form: name, work email, business name, optional tools; no phone; nothing pre-ticked | Pass |
-| Privacy policy link | **Fail until `privacy.htm` exists** |
+| Privacy policy link | Pass (`privacy.htm` created and linked site-wide) |
 | Core Web Vitals | Not measured on a live server. Locally the LCP image is preloaded, there is no layout shift from images, and scripts are deferred. Run PageSpeed Insights after deploying a preview |
 
 **Final improvement made:** after any "Book" jump on desktop, the cursor now lands in the first form field, saving the visitor a click at the moment of intent. Phones are skipped so the keyboard does not pop up uninvited.
