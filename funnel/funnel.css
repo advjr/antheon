@@ -193,3 +193,14 @@ body.funnel { opacity: 1; animation: none; }
 /* Buttons and arrow links inside article-styled sections keep their own colours */
 .prose a.btn-primary, .prose a.btn-primary:hover { color: #fff; text-decoration: none; }
 .prose a.text-link { text-decoration: none; }
+
+/* Final band: Book now card (book.antheonph.com) above the request form */
+.book-col { display: grid; gap: 14px; }
+.book-card .bc-kicker { font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--brand-violet); margin: 0 0 6px; }
+.book-card .bc-title { font-family: var(--font-display); font-size: 32px; line-height: 1.15; margin: 0 0 14px; color: var(--text); }
+.book-card .bc-list { list-style: none; display: grid; gap: 10px; margin: 0 0 20px; }
+.book-card .bc-list li { position: relative; padding-left: 28px; font-size: 16px; line-height: 1.55; color: var(--text); }
+.book-card .bc-list li::before { content: "\2713"; position: absolute; left: 0; top: 0; color: #15803D; font-weight: 700; }
+.book-card .btn { gap: 10px; }
+.f-final .cta-band p.or-request { margin: 6px 2px 0; font-size: 16px; color: rgba(255, 255, 255, 0.85); }
+@media (max-width: 767px) { .book-card .bc-title { font-size: 26px; } .book-card .bc-list li { font-size: 15px; } .f-final .cta-band p.or-request { font-size: 15px; } }

@@ -96,14 +96,16 @@
     new IntersectionObserver(function (es) { formShown = es[0].isIntersecting; setSticky(); }).observe(book);
   }
 
-  // ---------- After a "Book" jump on desktop, put the cursor in the first field ----------
-  // (skipped on touch screens so the keyboard does not pop up unasked)
-  if (window.matchMedia('(pointer: fine)').matches) {
-    document.addEventListener('click', function (e) {
-      if (!e.target.closest('a[href="#book"]')) return;
-      setTimeout(function () { var f = document.getElementById('f-name'); if (f && !f.value) f.focus({ preventScroll: true }); }, 900);
-    });
-  }
+  // ---------- Booking links: carry the visitor's campaign tags to book.antheonph.com ----------
+  // First-touch UTMs from this visit win; otherwise the funnel tags itself as the source.
+  document.querySelectorAll('a[data-book]').forEach(function (a) {
+    var u = new URL(a.href);
+    var tags = attr.utm_source
+      ? { utm_source: attr.utm_source, utm_medium: attr.utm_medium, utm_campaign: attr.utm_campaign, utm_content: attr.utm_content, utm_term: attr.utm_term }
+      : { utm_source: 'antheon-site', utm_medium: 'funnel', utm_campaign: 'tour-operator-crm', utm_content: a.getAttribute('data-cta-loc') || '' };
+    Object.keys(tags).forEach(function (k) { if (tags[k]) u.searchParams.set(k, tags[k]); });
+    a.href = u.toString();
+  });
 
   // ---------- Audit form ----------
   var form = document.getElementById('audit-form');

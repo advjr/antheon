@@ -399,20 +399,33 @@
     </section>
 
 
-    <!-- 12. FINAL CTA + FORM -->
+    <!-- 12. FINAL CTA: Book now (book.antheonph.com) or send a request (MailerLite form) -->
     <section class="f-final" id="book" aria-labelledby="book-title">
       <div class="container">
         <div class="cta-band">
           <div>
             <h2 id="book-title">Start with a Systems Audit</h2>
-            <p>Tell us which tools you use today. On a free 30-minute call we map how your business runs, show where information gets stuck and agree what to fix first.</p>
+            <p>Book a time now, or send a request and we will reply with times. On a free 30-minute call we map how your business runs, show where information gets stuck and agree what to fix first.</p>
             <ul class="next">
-              <li>We reply between 8 AM and 10 PM Philippine Time (GMT+8) with times for your call.</li>
+              <li>Book now: pick any open slot and get your Google Meet invite straight away.</li>
+              <li>Request: we reply between 8 AM and 10 PM Philippine Time (GMT+8) with times.</li>
               <li>The audit is free and takes 30 minutes.</li>
               <li>No obligation to build afterwards.</li>
             </ul>
           </div>
-          <form class="audit-form" id="audit-form" action="https://assets.mailerlite.com/jsonp/2505448/forms/192811915807818959/subscribe" method="POST" target="ml_funnel_iframe" novalidate>
+          <div class="book-col">
+            <div class="audit-form book-card">
+              <p class="bc-kicker">Book now · Free · 30 minutes · Google Meet</p>
+              <p class="bc-title">Pick a time that suits you</p>
+              <ul class="bc-list">
+                <li>Sunday to Thursday, 8 AM to 10 PM Philippine Time, shown in your own time zone</li>
+                <li>A few short questions so the call starts with your business</li>
+                <li>Your Google Meet invite arrives straight away</li>
+              </ul>
+              <a href="https://book.antheonph.com/" data-book class="btn btn-primary" data-cta-loc="final-book" data-cta-label="Choose a time">Choose a time <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+            <p class="or-request">Prefer not to pick a time yet? Send a request instead and we will reply with times.</p>
+            <form class="audit-form" id="audit-form" action="https://assets.mailerlite.com/jsonp/2505448/forms/192811915807818959/subscribe" method="POST" target="ml_funnel_iframe" novalidate>
             <input type="hidden" name="ml-submit" value="1">
             <input type="hidden" name="anticsrf" value="true">
             <input type="hidden" name="fields[last_name]" value="Systems Audit: tour operator CRM dashboard">
@@ -441,9 +454,10 @@
               <label for="f-tools">Which tools do you use today? <small>(optional)</small></label>
               <textarea id="f-tools" name="fields[country]" placeholder="For example: booking system, Xero, WhatsApp, a spreadsheet per departure"></textarea>
             </div>
-            <button type="submit" class="btn btn-primary" data-cta-loc="final" data-cta-label="Book My Free Systems Audit">Book My Free Systems Audit</button>
+            <button type="submit" class="btn btn-primary" data-cta-loc="final-request" data-cta-label="Send my request">Send my request</button>
             <p class="privacy">Your details go to Antheon’s email system (MailerLite) and are used to reply to you and arrange your audit. Read the <a href="privacy.htm">privacy policy</a>.</p>
           </form>
+          </div>
           <iframe name="ml_funnel_iframe" title="Form submission" style="display:none" aria-hidden="true"></iframe>
         </div>
       </div>
@@ -558,7 +572,7 @@
           "description": "A free, 30-minute call reviewing how the business runs today, ending in what to fix first and, if wanted, a build scope and quote.",
           "price": "0",
           "priceCurrency": "USD",
-          "url": "https://www.antheonph.com/tour-operator-crm-dashboard.htm#book"
+          "url": "https://book.antheonph.com/"
         }
       },
       {
