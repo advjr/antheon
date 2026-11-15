@@ -1,0 +1,17 @@
+# Antheon
+> Antheon is a systems and process engineering company. It audits how a business runs, then designs and builds connected systems: custom CRMs, dashboards, process automations and AI-powered workflows. Every project starts with a fixed-fee, scoped Systems Audit.
+
+## Services
+- [Tour operator CRM dashboard](https://www.antheonph.com/tour-operator-crm-dashboard.htm): one live screen for tour and travel businesses with six tabs (Overview, Pipeline, Departures, Travellers, Inbox, Insights), alerts, automations and a read-only AI assistant. Built for a tour company in Australia.
+- [Systems Audit, System Build, Ongoing Partner](https://www.antheonph.com/#engagements): how engagements are structured.
+- [How Antheon works](https://www.antheonph.com/#process): Audit, Design, Build, Optimise.
+
+## Writing
+- [Your whole company on one screen](https://www.antheonph.com/blog/your-whole-company-on-one-screen.htm): how the tour company dashboard was built.
+
+## Demo
+- [Travelz CRM demo](https://www.antheonph.com/projects/travelz-crm/index.html): a working copy of the tour operator dashboard with sample data for a fictional company.
+
+## Contact
+- Email: dev@antheonph.com
+- Book a Systems Audit: https://www.antheonph.com/tour-operator-crm-dashboard.htm#book

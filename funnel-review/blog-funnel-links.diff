@@ -1,0 +1,42 @@
+diff --git a/blog/your-whole-company-on-one-screen.htm b/blog/your-whole-company-on-one-screen.htm
+index 20f6574..2d47ba3 100644
+--- a/blog/your-whole-company-on-one-screen.htm
++++ b/blog/your-whole-company-on-one-screen.htm
+@@ -60,9 +60,9 @@
+         <a href="../index.htm#engagements">Engagements</a>
+         <a href="../index.htm#faq">FAQ</a>
+         <a href="index.htm" class="active">Blog</a>
+-        <a href="../index.htm#contact" class="btn btn-primary btn-sm mobile-cta" data-cta="post-nav-book-mobile">Book a Systems Audit</a>
++        <a href="../tour-operator-crm-dashboard.htm?utm_source=antheon-blog&amp;utm_medium=internal&amp;utm_campaign=one-screen-funnel" class="btn btn-primary btn-sm mobile-cta" data-cta="post-nav-book-mobile">Book a Systems Audit</a>
+       </div>
+-      <a href="../index.htm#contact" class="btn btn-primary btn-sm nav-cta" data-cta="post-nav-book">Book a Systems Audit</a>
++      <a href="../tour-operator-crm-dashboard.htm?utm_source=antheon-blog&amp;utm_medium=internal&amp;utm_campaign=one-screen-funnel" class="btn btn-primary btn-sm nav-cta" data-cta="post-nav-book">Book a Systems Audit</a>
+       <button class="nav-burger" aria-label="Open menu" aria-expanded="false">
+         <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+         <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+@@ -227,6 +227,7 @@
+               <li><strong>Build.</strong> You get a working dashboard early, then we shape it together, page by page, based on real feedback from your team.</li>
+               <li><strong>Grow.</strong> New tabs, alerts, AI features and reports are added as the business changes.</li>
+             </ol>
++            <p>Want the details on what the build includes and how the audit works? See the <a href="../tour-operator-crm-dashboard.htm?utm_source=antheon-blog&amp;utm_medium=internal&amp;utm_campaign=one-screen-funnel">tour operator CRM dashboard</a> page.</p>
+           </div>
+ 
+           <div class="post-foot">
+@@ -259,7 +260,7 @@
+         <div class="cta-band">
+           <h2>Let’s build yours</h2>
+           <p>If you want to see your whole company on one screen, with live numbers, smart alerts and an AI assistant, let’s talk.</p>
+-          <a href="../index.htm#contact" class="btn btn-primary" data-cta="post-book-your-whole-company-on-one-screen">Book a Systems Audit</a>
++          <a href="../tour-operator-crm-dashboard.htm?utm_source=antheon-blog&amp;utm_medium=internal&amp;utm_campaign=one-screen-funnel" class="btn btn-primary" data-cta="post-book-your-whole-company-on-one-screen">Book a Systems Audit</a>
+         </div>
+       </div>
+     </div>
+@@ -287,7 +288,7 @@
+         <div>
+           <h4>Work With Us</h4>
+           <ul>
+-            <li><a href="../index.htm#contact">Book a Systems Audit</a></li>
++            <li><a href="../tour-operator-crm-dashboard.htm?utm_source=antheon-blog&amp;utm_medium=internal&amp;utm_campaign=one-screen-funnel">Book a Systems Audit</a></li>
+             <li><a href="mailto:dev@antheonph.com">dev@antheonph.com</a></li>
+             <li><a href="https://wa.me/639914746063" target="_blank" rel="noopener">WhatsApp</a></li>
+           </ul>

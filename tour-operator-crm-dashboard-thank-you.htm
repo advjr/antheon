@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+  <script>window.dataLayer = window.dataLayer || [];</script>
+  <!-- Google Tag Manager. Replace GTM-XXXXXXX before going live. -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
+  <!-- End Google Tag Manager -->
+
+  <title>Your Systems Audit Request Is In | Antheon</title>
+  <meta name="description" content="Thank you for requesting a Systems Audit. Here is what happens next and what to prepare for the call.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://www.antheonph.com/tour-operator-crm-dashboard-thank-you.htm">
+  <link rel="icon" type="image/png" href="asset/Ann.png">
+  <meta name="theme-color" content="#1A1230">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="blog/blog.css">
+  <link rel="stylesheet" href="funnel/funnel.css">
+</head>
+<body class="funnel">
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <header class="f-header">
+    <nav class="container" aria-label="Main">
+      <a href="#top" class="brand" aria-label="Antheon, back to the top of this page">
+        <img src="asset/Ann.png" alt="Antheon logo, AN monogram in violet and blue" width="40" height="34" decoding="async">
+      </a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="f-hero" aria-labelledby="ty-title">
+      <div class="container">
+        <div class="inner hero-in">
+          <span class="eyebrow"><span class="dot" aria-hidden="true"></span><strong>Request received</strong></span>
+          <h1 id="ty-title">Your Systems Audit request is in</h1>
+          <p class="sub">Thank you. Here is exactly what happens next, and what to have ready so the audit call is useful from the first minute.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="f-sec" style="padding-top:24px">
+      <div class="container">
+        <div class="f-col prose">
+          <h2>What happens next?</h2>
+          <ol>
+            <li><strong>We reply with times.</strong> Within <mark class="ph">[CONFIRM: one business day]</mark>, by email, with times for your audit call.</li>
+            <li><strong>The audit call.</strong> <mark class="ph">[CONFIRM: length and format, e.g. 45 to 60 minutes on video]</mark>. We walk through how your business runs today and where information gets stuck.</li>
+            <li><strong>Your plan.</strong> You receive a map of how you run today, a prioritised roadmap, and a clear build scope and quote. Building is a separate decision, with no obligation.</li>
+          </ol>
+
+          <h2>What should I prepare for the call?</h2>
+          <p>A simple list of the tools your team uses today is the most useful thing you can bring. Names are enough. No logins, passwords or exports are needed for the call.</p>
+          <div class="takeaways">
+            <p class="toc-label">Your tool list</p>
+            <ul>
+              <li>Booking system and payment provider</li>
+              <li>Ad accounts, such as Google, Facebook and Instagram</li>
+              <li>Where enquiries arrive: email, WhatsApp, web chat, Instagram, phone</li>
+              <li>Spreadsheets for departures, room lists or payments</li>
+              <li>Anything the team uses for tasks or messages, such as Slack</li>
+              <li>The three questions you ask your team most often</li>
+            </ul>
+          </div>
+
+          <h2>While you wait</h2>
+          <p>See the dashboard in action on the public demo, which runs on sample data for a fictional tour company, or read the story of how it was built.</p>
+          <div class="f-cta" style="border-top:0;padding-top:0;margin-top:20px">
+            <a href="projects/travelz-crm/index.html" class="btn btn-primary" target="_blank" rel="noopener" data-demo-link="thank-you">Open the live demo<span class="sr-only"> (opens in a new tab)</span></a>
+            <a href="blog/your-whole-company-on-one-screen.htm" class="text-link">Read how it was built</a>
+          </div>
+          <p style="margin-top:28px;font-size:16px;color:var(--text-muted)">Need to add something to your request? Email <a href="mailto:dev@antheonph.com" data-email-link="thank-you">dev@antheonph.com</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="f-footer">
+    <div class="container">
+      <div class="row">
+        <div>
+          <span class="brand"><span class="wordmark"><span class="ant">ANT</span><span class="heon">HEON</span></span></span>
+          <p class="f-about">Systems and process engineering for growing businesses.</p>
+        </div>
+        <div class="links">
+          <a href="privacy.htm">Privacy policy</a>
+          <a href="mailto:dev@antheonph.com">dev@antheonph.com</a>
+          <a href="index.htm">Antheon home</a>
+        </div>
+      </div>
+      <div class="foot-bottom"><span>© 2026 Antheon. Engineered for how you operate.</span></div>
+    </div>
+  </footer>
+
+  <script>
+    // Primary conversion: fires once, and only for visitors who arrive here from the audit form.
+    (function () {
+      var pending = null;
+      try { pending = JSON.parse(sessionStorage.getItem('antheon_audit_pending')); } catch (e) {}
+      if (!pending) return;
+      try { sessionStorage.removeItem('antheon_audit_pending'); } catch (e) {}
+      window.dataLayer.push({
+        event: 'booking_complete', form_id: 'tour_crm_audit', conversion: 'primary',
+        utm_source: pending.utm_source || '', utm_medium: pending.utm_medium || '', utm_campaign: pending.utm_campaign || ''
+      });
+    })();
+    document.addEventListener('click', function (e) {
+      var d = e.target.closest('[data-demo-link]');
+      if (d) window.dataLayer.push({ event: 'demo_open', demo_location: d.getAttribute('data-demo-link') });
+    });
+  </script>
+  <script src="blog/blog.js" defer></script>
+</body>
+</html>
