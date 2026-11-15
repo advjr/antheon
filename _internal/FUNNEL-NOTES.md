@@ -10,8 +10,8 @@ Branch: `funnel/tour-operator-crm` (committed locally, **not pushed**).
 | `funnel/sync_faq_schema.py` | Rebuilds the FAQPage JSON-LD from the visible FAQ. Run after any FAQ edit |
 | `blog/media/travelz-crm-walkthrough-poster.jpg` | Still frame from the existing walkthrough video, used as the click-to-play poster |
 | `sitemap.xml`, `llms.txt` | New (neither existed before) |
-| `funnel-review/blog-funnel-links.diff` | Proposed blog changes, **not applied** |
-| `ab-variants.md` | Hero headline variants and test plan |
+| `_internal/funnel-review/blog-funnel-links.diff` (now applied) | Proposed blog changes, **not applied** |
+| `_internal/ab-variants.md` | Hero headline variants and test plan |
 
 ---
 
@@ -91,7 +91,7 @@ The blog targets the informational "how I built it" intent, and the funnel targe
 
 ## 5. Headline variants
 
-See `ab-variants.md`. Variant A is live, and B and C are kept in an HTML comment at the top of the page.
+See `_internal/ab-variants.md`. Variant A is live, and B and C are kept in an HTML comment at the top of the page.
 
 ## 6. Analytics event map
 
