@@ -107,6 +107,34 @@
     a.href = u.toString();
   });
 
+  // ---------- Book now first, request form on demand ----------
+  // Without JS both stay visible; with JS the form waits behind "Send a request instead".
+  var bookCard = document.getElementById('book-card');
+  var showReq = document.getElementById('show-request');
+  var showBook = document.getElementById('show-book');
+  var reqForm = document.getElementById('audit-form');
+  if (bookCard && showReq && showBook && reqForm) {
+    var swap = function (toForm) {
+      bookCard.hidden = toForm; showReq.hidden = toForm;
+      reqForm.hidden = !toForm; showBook.hidden = !toForm;
+      showReq.setAttribute('aria-expanded', String(toForm));
+    };
+    swap(false);
+    showReq.addEventListener('click', function () {
+      swap(true);
+      push({ event: 'request_form_open', cta_location: 'final' });
+      var first = reqForm.querySelector('#f-name');
+      if (first) first.focus({ preventScroll: true });
+      reqForm.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
+    });
+    showBook.addEventListener('click', function () {
+      swap(false);
+      var cta = bookCard.querySelector('a[data-book]');
+      if (cta) cta.focus({ preventScroll: true });
+      bookCard.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
+    });
+  }
+
   // ---------- Audit form ----------
   var form = document.getElementById('audit-form');
   if (form) {

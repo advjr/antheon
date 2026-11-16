@@ -414,7 +414,7 @@
             </ul>
           </div>
           <div class="book-col">
-            <div class="audit-form book-card">
+            <div class="audit-form book-card" id="book-card">
               <p class="bc-kicker">Book now · Free · 30 minutes · Google Meet</p>
               <p class="bc-title">Pick a time that suits you</p>
               <ul class="bc-list">
@@ -424,7 +424,7 @@
               </ul>
               <a href="https://book.antheonph.com/" data-book class="btn btn-primary" data-cta-loc="final-book" data-cta-label="Choose a time">Choose a time <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             </div>
-            <p class="or-request">Prefer not to pick a time yet? Send a request instead and we will reply with times.</p>
+            <button type="button" class="or-request" id="show-request" aria-controls="audit-form" aria-expanded="false" hidden>Prefer not to pick a time yet? <span class="u">Send a request instead</span> and we will reply with times.</button>
             <form class="audit-form" id="audit-form" action="https://assets.mailerlite.com/jsonp/2505448/forms/192811915807818959/subscribe" method="POST" target="ml_funnel_iframe" novalidate>
             <input type="hidden" name="ml-submit" value="1">
             <input type="hidden" name="anticsrf" value="true">
@@ -455,8 +455,9 @@
               <textarea id="f-tools" name="fields[country]" placeholder="For example: booking system, Xero, WhatsApp, a spreadsheet per departure"></textarea>
             </div>
             <button type="submit" class="btn btn-primary" data-cta-loc="final-request" data-cta-label="Send my request">Send my request</button>
-            <p class="privacy">Your details go to Antheon’s email system (MailerLite) and are used to reply to you and arrange your audit. Read the <a href="privacy.htm">privacy policy</a>.</p>
+            <p class="privacy">Your details go to Antheon’s email system and are used to reply to you and arrange your audit. Read the <a href="privacy.htm">privacy policy</a>.</p>
           </form>
+            <button type="button" class="or-request" id="show-book" aria-controls="book-card" hidden>Prefer to pick a time? <span class="u">Book a slot now instead</span>.</button>
           </div>
           <iframe name="ml_funnel_iframe" title="Form submission" style="display:none" aria-hidden="true"></iframe>
         </div>

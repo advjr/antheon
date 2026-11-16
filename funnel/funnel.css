@@ -202,5 +202,9 @@ body.funnel { opacity: 1; animation: none; }
 .book-card .bc-list li { position: relative; padding-left: 28px; font-size: 16px; line-height: 1.55; color: var(--text); }
 .book-card .bc-list li::before { content: "\2713"; position: absolute; left: 0; top: 0; color: #15803D; font-weight: 700; }
 .book-card .btn { gap: 10px; }
-.f-final .cta-band p.or-request { margin: 6px 2px 0; font-size: 16px; color: rgba(255, 255, 255, 0.85); }
-@media (max-width: 767px) { .book-card .bc-title { font-size: 26px; } .book-card .bc-list li { font-size: 15px; } .f-final .cta-band p.or-request { font-size: 15px; } }
+.f-final .cta-band .or-request { display: block; width: 100%; margin: 6px 2px 0; padding: 0; border: 0; background: none; font: inherit; font-size: 16px; line-height: 1.6; text-align: left; color: rgba(255, 255, 255, 0.85); cursor: pointer; }
+.f-final .cta-band .or-request .u { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.f-final .cta-band .or-request:hover .u { text-decoration-thickness: 2px; }
+.f-final .cta-band .or-request:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 6px; }
+.book-col [hidden] { display: none !important; }
+@media (max-width: 767px) { .book-card .bc-title { font-size: 26px; } .book-card .bc-list li { font-size: 15px; } .f-final .cta-band .or-request { font-size: 15px; } }
