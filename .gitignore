@@ -4,3 +4,6 @@ resume/asset/testimonial/originals/
 
 # Client source for the Travelz CRM demo: real data and API code, never commit
 projects/booking-progress-main/
+
+# Large reference media (kept locally, never published)
+agents/*.mp4
