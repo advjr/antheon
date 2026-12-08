@@ -170,11 +170,10 @@
     .st.big .l { font-size: 22px; margin-top: 12px; }
     .s-foot .map { position: absolute; left: 860px; top: 300px; width: 980px; z-index: 2; }
     .s-foot .map img { width: 100%; height: auto; opacity: 0.32; }
-    .pin { position: absolute; transform: translate(-11px, -11px); display: flex; align-items: center; gap: 14px; }
-    .pin i { width: 22px; height: 22px; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 8px rgba(147,51,234,0.2); flex-shrink: 0; }
-    .pin b { background: var(--grad); color: #fff; font-size: 18px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 5px 12px; border-radius: 5px; white-space: nowrap; }
-    .pin.left { flex-direction: row-reverse; transform: translate(calc(-100% + 11px), -11px); }
-    .s-foot .note { position: absolute; left: 900px; bottom: 90px; font-size: 22px; color: var(--muted); z-index: 2; }
+    .s-foot .map .pins { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+    .s-foot .map .lbl { position: absolute; transform: translateY(-50%); background: var(--grad); color: #fff; font-size: 16px; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; padding: 4px 11px; border-radius: 5px; white-space: nowrap; box-shadow: 0 8px 18px -10px rgba(26,18,48,0.5); }
+    .s-foot .map .lbl.r { transform: translate(-100%, -50%); }
+    .s-foot .note { position: absolute; left: 860px; bottom: 90px; font-size: 22px; color: var(--muted); z-index: 2; }
 
     /* ---------- 6 + 7. Services, How we work ---------- */
     .split-left { position: absolute; left: 100px; top: 270px; width: 820px; z-index: 2; }
@@ -369,13 +368,24 @@
           </div>
         </div>
         <div class="map">
-          <img src="asset/world-dots-violet.svg" alt="Dotted world map showing where Antheon works" width="1200" height="476">
-          <div class="pin left" style="left:31.99%;top:48.24%"><i></i><b>Philippines HQ</b></div>
-          <div class="pin left" style="left:30.29%;top:87.35%"><i></i><b>Perth</b></div>
-          <div class="pin" style="left:42.87%;top:84.57%"><i></i><b>Byron Bay</b></div>
-          <div class="pin" style="left:79%;top:27.73%"><i></i><b>United States</b></div>
+          <img src="asset/world-dots-violet.svg" alt="Dotted world map pinning where Antheon works: the Philippines, Singapore, the UAE, Saudi Arabia, Australia and the USA" width="1200" height="476">
+          <svg class="pins" viewBox="0 0 1200 476" aria-hidden="true"><g stroke="#6D48E6" stroke-width="2" fill="none" opacity="0.75"><path d="M384.0 229.6 L350 229.6"/><path d="M315.3 282.6 L345 338"/><path d="M121.1 187.2 L150 138"/><path d="M86.8 189.2 L20 300"/><path d="M363.4 415.8 L300 470"/><path d="M478.0 378.0 L640 330"/><path d="M513.8 400.3 L640 376"/><path d="M514.4 402.6 L640 422"/><path d="M488.0 416.0 L640 468"/><path d="M504.8 423.5 L640 514"/><path d="M479.8 439.2 L640 560"/><path d="M480.6 440.7 L640 606"/><path d="M862.0 140.0 L830 100"/><path d="M1042.0 127.6 L1070 92"/></g><circle cx="384.0" cy="229.6" r="15" fill="rgba(147,51,234,0.2)"/><circle cx="384.0" cy="229.6" r="8" fill="#1A1230"/><circle cx="315.3" cy="282.6" r="15" fill="rgba(147,51,234,0.2)"/><circle cx="315.3" cy="282.6" r="8" fill="#1A1230"/><circle cx="121.1" cy="187.2" r="15" fill="rgba(147,51,234,0.2)"/><circle cx="121.1" cy="187.2" r="8" fill="#1A1230"/><circle cx="86.8" cy="189.2" r="15" fill="rgba(147,51,234,0.2)"/><circle cx="86.8" cy="189.2" r="8" fill="#1A1230"/><circle cx="363.4" cy="415.8" r="15" fill="rgba(147,51,234,0.2)"/><circle cx="363.4" cy="415.8" r="8" fill="#1A1230"/><circle cx="478.0" cy="378.0" r="15" fill="rgba(147,51,234,0.2)"/><circle cx="478.0" cy="378.0" r="8" fill="#1A1230"/><circle cx="513.8" cy="400.3" r="15" fill="rgba(147,51,234,0.2)"/><circle cx="513.8" cy="400.3" r="8" fill="#1A1230"/><circle cx="514.4" cy="402.6" r="15" fill="rgba(147,51,234,0.2)"/><circle cx="514.4" cy="402.6" r="8" fill="#1A1230"/><circle cx="488.0" cy="416.0" r="15" fill="rgba(147,51,234,0.2)"/><circle cx="488.0" cy="416.0" r="8" fill="#1A1230"/><circle cx="504.8" cy="423.5" r="15" fill="rgba(147,51,234,0.2)"/><circle cx="504.8" cy="423.5" r="8" fill="#1A1230"/><circle cx="479.8" cy="439.2" r="15" fill="rgba(147,51,234,0.2)"/><circle cx="479.8" cy="439.2" r="8" fill="#1A1230"/><circle cx="480.6" cy="440.7" r="15" fill="rgba(147,51,234,0.2)"/><circle cx="480.6" cy="440.7" r="8" fill="#1A1230"/><circle cx="862.0" cy="140.0" r="15" fill="rgba(147,51,234,0.2)"/><circle cx="862.0" cy="140.0" r="8" fill="#1A1230"/><circle cx="1042.0" cy="127.6" r="15" fill="rgba(147,51,234,0.2)"/><circle cx="1042.0" cy="127.6" r="8" fill="#1A1230"/></svg>
+          <b class="lbl r" style="left:29.17%;top:48.24%">Philippines HQ</b>
+          <b class="lbl" style="left:28.75%;top:71.01%">Singapore</b>
+          <b class="lbl" style="left:12.50%;top:28.99%">Dubai, UAE</b>
+          <b class="lbl" style="left:1.67%;top:63.03%">Saudi Arabia</b>
+          <b class="lbl r" style="left:25.00%;top:98.74%">Perth</b>
+          <b class="lbl" style="left:53.33%;top:69.33%">Queensland</b>
+          <b class="lbl" style="left:53.33%;top:78.99%">Miami QLD</b>
+          <b class="lbl" style="left:53.33%;top:88.66%">Byron Bay</b>
+          <b class="lbl" style="left:53.33%;top:98.32%">NSW</b>
+          <b class="lbl" style="left:53.33%;top:107.98%">Sydney</b>
+          <b class="lbl" style="left:53.33%;top:117.65%">Melbourne</b>
+          <b class="lbl" style="left:53.33%;top:127.31%">Frankston South</b>
+          <b class="lbl r" style="left:69.17%;top:21.01%">California</b>
+          <b class="lbl" style="left:89.17%;top:19.33%">New Jersey</b>
         </div>
-        <p class="note">Based in the Philippines. Building for businesses in Australia and the USA.</p>
+        <p class="note">Based in the Philippines. Building for businesses across Australia, Asia, the Middle East and the USA.</p>
       </div>
     </section>
 
