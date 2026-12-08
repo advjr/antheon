@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Company Profile | Antheon, Systems and Process Engineering</title>
+  <meta name="description" content="Antheon's company profile: who we are, the businesses we work with, our services and how we build connected CRMs, automations and AI workflows.">
+  <link rel="canonical" href="https://www.antheonph.com/profile/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Antheon Company Profile">
+  <meta property="og:description" content="Who we are, who we work with, and how we engineer the systems behind how businesses run.">
+  <meta property="og:image" content="https://www.antheonph.com/asset/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://www.antheonph.com/profile/">
+  <meta property="og:site_name" content="Antheon">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.antheonph.com/asset/og-image.jpg">
+
+  <link rel="icon" type="image/png" href="../asset/Ann.png">
+  <link rel="apple-touch-icon" href="../asset/Ann.png">
+  <meta name="theme-color" content="#0E0A1F">
+  <meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ========================================
+       ANTHEON. Company profile, 16:9 slides (1920 x 1080).
+       Layout follows the NomuHub profile structure, in Antheon branding.
+       Screen: slides scale to fit. Print / PDF: one slide per page.
+       ======================================== */
+    :root {
+      --ink: #1A1230;
+      --deep: #0E0A1F;
+      --violet: #9333EA;
+      --mid: #6D48E6;
+      --blue: #3B82F6;
+      --lav: #C4B5FD;
+      --grad: linear-gradient(105deg, #9333EA 0%, #6D48E6 50%, #3B82F6 100%);
+      --serif: 'Instrument Serif', Georgia, serif;
+      --sans: 'Instrument Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --s: 1;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: #07050F; color: #fff; font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+    h1, h2, h3 { text-wrap: balance; font-weight: 400; }
+    img { display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ---------- Screen chrome ---------- */
+    .bar {
+      position: sticky; top: 0; z-index: 20;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 14px 24px; background: rgba(7,5,15,0.88);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .bar .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 16px; letter-spacing: 0.02em; }
+    .bar .brand img { height: 30px; width: auto; }
+    .bar .brand .t { color: rgba(255,255,255,0.7); font-weight: 500; }
+    .bar .actions { display: flex; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 10px;
+      font-size: 16px; font-weight: 600; transition: transform 0.2s ease, box-shadow 0.25s ease, background 0.2s ease;
+    }
+    .btn-primary { background: var(--grad); color: #fff; box-shadow: 0 8px 24px -8px rgba(109,72,230,0.6); }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 32px -8px rgba(109,72,230,0.7); }
+    .btn-ghost { border: 1px solid rgba(255,255,255,0.25); color: #fff; }
+    .btn-ghost:hover { background: rgba(255,255,255,0.08); }
+    @media (max-width: 640px) { .bar .brand .t, .btn-ghost { display: none; } }
+
+    .deck { display: flex; flex-direction: column; align-items: center; gap: 28px; padding: 28px 16px 64px; }
+    .frame { width: calc(1920px * var(--s)); height: calc(1080px * var(--s)); position: relative; border-radius: 10px; overflow: hidden; box-shadow: 0 24px 60px -24px rgba(0,0,0,0.8); }
+    .slide { position: absolute; top: 0; left: 0; width: 1920px; height: 1080px; overflow: hidden; transform: scale(var(--s)); transform-origin: top left; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .frame { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+      .frame.visible { opacity: 1; transform: none; }
+    }
+
+    @page { size: 1920px 1080px; margin: 0; }
+    @media print {
+      body { background: #fff; }
+      .bar { display: none; }
+      .deck { padding: 0; gap: 0; display: block; }
+      .frame { width: 1920px; height: 1080px; border-radius: 0; box-shadow: none; opacity: 1 !important; transform: none !important; break-after: page; page-break-after: always; }
+      .frame:last-child { break-after: auto; page-break-after: auto; }
+      .slide { transform: none; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+
+    /* ---------- Shared slide pieces ---------- */
+    .dark { background: var(--deep); color: #fff; }
+    .glow::before, .glow::after { content: ""; position: absolute; border-radius: 50%; filter: blur(120px); pointer-events: none; }
+    .glow::before { width: 900px; height: 900px; left: -260px; top: -320px; background: rgba(147,51,234,0.42); }
+    .glow::after { width: 900px; height: 900px; right: -300px; bottom: -380px; background: rgba(59,130,246,0.38); }
+    .grid-lines { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px); background-size: 96px 96px; -webkit-mask-image: radial-gradient(ellipse at center, #000 30%, transparent 78%); mask-image: radial-gradient(ellipse at center, #000 30%, transparent 78%); }
+    .photo { position: absolute; inset: 0; background-size: cover; background-position: center; }
+    .shade { position: absolute; inset: 0; }
+    .pad { position: absolute; inset: 0; padding: 120px 100px; }
+    .title { font-family: var(--serif); font-size: 132px; line-height: 1.02; letter-spacing: -0.02em; display: inline-flex; align-items: center; gap: 28px; }
+    .title em { font-style: italic; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: 6px; }
+    .dark .title em { background: linear-gradient(105deg, #C4B5FD 0%, #A78BFA 45%, #93C5FD 100%); -webkit-background-clip: text; background-clip: text; }
+    .lead { font-size: 30px; line-height: 1.6; color: rgba(255,255,255,0.86); max-width: 860px; }
+    .lead + .lead { margin-top: 28px; }
+    .eyebrow { font-size: 20px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--lav); }
+    .accent-svg { flex-shrink: 0; overflow: visible; }
+
+    /* ---------- 1. Cover ---------- */
+    .s-cover .center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 34px; z-index: 2; }
+    .s-cover .mark { width: 300px; height: 300px; border: 3px solid rgba(255,255,255,0.9); display: grid; place-items: center; }
+    .s-cover .mark img { width: 190px; height: auto; }
+    .s-cover .word { font-weight: 700; font-size: 64px; letter-spacing: 0.22em; padding-left: 0.22em; }
+    .s-cover .word .h { color: var(--lav); }
+    .s-cover .sub { font-size: 24px; letter-spacing: 0.32em; text-transform: uppercase; color: rgba(255,255,255,0.66); padding-left: 0.32em; }
+    .s-cover .foot { position: absolute; left: 100px; right: 100px; bottom: 70px; display: flex; justify-content: space-between; font-size: 20px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.5); z-index: 2; }
+
+    /* ---------- 2. Tagline ---------- */
+    .s-tag .photo { background-image: url('asset/analytics-bg.jpg'); filter: saturate(0.9); }
+    .s-tag .shade { background: linear-gradient(180deg, rgba(14,10,31,0.62) 0%, rgba(14,10,31,0.78) 55%, rgba(14,10,31,0.94) 100%), linear-gradient(105deg, rgba(147,51,234,0.25), rgba(59,130,246,0.18)); }
+    .s-tag .center { position: absolute; left: 0; right: 0; bottom: 210px; text-align: center; z-index: 2; }
+    .s-tag h1 { font-family: var(--serif); font-size: 128px; line-height: 1.04; letter-spacing: -0.02em; }
+    .s-tag h1 em { font-style: italic; color: var(--lav); }
+    .s-tag .swoosh { display: block; margin: 18px auto 0; }
+
+    /* ---------- 3. Story ---------- */
+    .s-story { background: radial-gradient(1200px 700px at 85% 40%, rgba(109,72,230,0.32), transparent 65%), var(--deep); }
+    .s-story .watermark { position: absolute; right: 90px; top: 250px; width: 760px; opacity: 0.05; filter: grayscale(1) brightness(3); }
+    .s-story .left { position: absolute; left: 100px; top: 210px; width: 930px; }
+    .s-story .left .title { margin-bottom: 56px; }
+    .s-story .def { position: absolute; left: 1250px; top: 470px; width: 560px; color: rgba(255,255,255,0.62); font-size: 26px; line-height: 1.5; }
+    .s-story .def .w { font-size: 30px; color: rgba(255,255,255,0.9); }
+    .s-story .def .w span { color: rgba(255,255,255,0.5); margin-left: 14px; font-size: 24px; }
+    .s-story .def .pos { font-family: var(--serif); font-style: italic; font-size: 32px; margin: 10px 0 18px; color: var(--lav); }
+
+    /* ---------- 4 + 8. Light slides ---------- */
+    .light { background: #fff; color: var(--ink); }
+    .blob { position: absolute; border-radius: 50%; filter: blur(110px); pointer-events: none; }
+    .curve { position: absolute; inset: 0; pointer-events: none; }
+    .light .title { color: var(--ink); }
+
+    .s-trust .head { position: absolute; left: 100px; top: 96px; }
+    .s-trust .head .title { position: relative; padding: 18px 64px 26px 16px; }
+    .s-trust .head .loop { position: absolute; left: -46px; top: -40px; width: 660px; height: 230px; overflow: visible; }
+    .s-trust .cols { position: absolute; left: 100px; top: 340px; display: grid; grid-template-columns: 760px 760px; gap: 120px; font-size: 26px; line-height: 1.6; color: #3B3550; }
+    .s-trust .logos { position: absolute; left: 100px; right: 100px; top: 590px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px 36px; }
+    .tile { height: 172px; background: #fff; border: 1px solid #ECE9F5; border-radius: 18px; display: grid; place-items: center; padding: 26px 34px; box-shadow: 0 18px 40px -26px rgba(26,18,48,0.35); }
+    .tile img { max-width: 100%; max-height: 108px; width: auto; height: auto; object-fit: contain; }
+    .tile.ink { background: var(--ink); border-color: var(--ink); }
+    .tile.square img { max-height: 132px; border-radius: 12px; }
+    .tile.wide img { max-height: 62px; }
+
+    /* ---------- 5. Footprint ---------- */
+    .s-foot { background: radial-gradient(900px 600px at 72% 45%, rgba(59,130,246,0.18), transparent 70%), #0D0B1C; }
+    .s-foot .title { position: absolute; left: 100px; top: 72px; }
+    .s-foot .uline { position: absolute; left: 92px; top: 214px; }
+    .s-foot .stats { position: absolute; left: 100px; top: 270px; width: 720px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .st { border: 2px dashed rgba(255,255,255,0.22); border-radius: 12px; padding: 26px 24px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; }
+    .st.big { grid-column: 1 / -1; flex-direction: row; text-align: left; gap: 48px; padding: 34px 56px; }
+    .st svg { width: 64px; height: 64px; color: #fff; flex-shrink: 0; }
+    .st.big svg { width: 110px; height: 110px; }
+    .st .n { font-size: 52px; font-weight: 700; line-height: 1; letter-spacing: 0.01em; }
+    .st.big .n { font-size: 84px; }
+    .st .l { font-size: 17px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.82); line-height: 1.35; }
+    .st.big .l { font-size: 22px; margin-top: 12px; }
+    .s-foot .map { position: absolute; left: 860px; top: 300px; width: 980px; }
+    .s-foot .map img { width: 100%; height: auto; opacity: 0.2; }
+    .pin { position: absolute; transform: translate(-11px, -11px); display: flex; align-items: center; gap: 14px; }
+    .pin i { width: 22px; height: 22px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 8px rgba(196,181,253,0.25); flex-shrink: 0; }
+    .pin b { background: var(--mid); color: #fff; font-size: 18px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 5px 12px; border-radius: 4px; white-space: nowrap; }
+    .pin.left { flex-direction: row-reverse; transform: translate(calc(-100% + 11px), -11px); }
+    .s-foot .note { position: absolute; left: 900px; bottom: 90px; font-size: 22px; color: rgba(255,255,255,0.6); }
+
+    /* ---------- 6 + 7. Icon grid slides ---------- */
+    .s-serv .photo { background-image: url('asset/dashboard-bg.jpg'); filter: blur(7px) saturate(0.8); transform: scale(1.04); }
+    .s-serv .shade { background: linear-gradient(90deg, rgba(14,10,31,0.96) 0%, rgba(14,10,31,0.9) 45%, rgba(26,18,48,0.84) 100%), radial-gradient(900px 700px at 78% 50%, rgba(109,72,230,0.35), transparent 70%); }
+    .s-proc .photo { background-image: url('asset/analytics-bg.jpg'); background-position: center 70%; filter: blur(2px); transform: scale(1.04); }
+    .s-proc .shade { background: linear-gradient(90deg, rgba(14,10,31,0.96) 0%, rgba(14,10,31,0.88) 48%, rgba(14,10,31,0.8) 100%), radial-gradient(800px 600px at 80% 45%, rgba(59,130,246,0.25), transparent 70%); }
+    .split-left { position: absolute; left: 100px; top: 260px; width: 860px; z-index: 2; }
+    .split-left .title { margin-bottom: 52px; }
+    .icons { position: absolute; z-index: 2; display: grid; }
+    .s-serv .icons { left: 1080px; top: 250px; grid-template-columns: repeat(3, 250px); gap: 86px 0; }
+    .ic { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px; }
+    .ic svg { width: 104px; height: 104px; color: #fff; }
+    .ic .lbl { font-size: 19px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.35; }
+    .s-proc .icons { left: 1110px; top: 190px; grid-template-columns: repeat(2, 330px); gap: 70px 60px; }
+    .step { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px; }
+    .step svg { width: 96px; height: 96px; color: #fff; }
+    .step .num { font-family: var(--serif); font-style: italic; font-size: 30px; color: var(--lav); }
+    .step .lbl { font-size: 22px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+    .step p { font-size: 19px; line-height: 1.5; color: rgba(255,255,255,0.72); max-width: 300px; }
+
+    /* ---------- 8. Selected work ---------- */
+    .s-work .center-head { position: absolute; left: 0; right: 0; top: 130px; text-align: center; }
+    .s-work .center-head .title { position: relative; }
+    .s-work .center-head .uline { position: absolute; left: 50%; top: 150px; transform: translateX(-12%); }
+    .s-work .cards { position: absolute; left: 100px; right: 100px; top: 430px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 34px; }
+    .wcard { background: #fff; border-radius: 16px; overflow: hidden; border: 1px solid #ECE9F5; box-shadow: 0 24px 50px -30px rgba(26,18,48,0.45); }
+    .wcard .chrome { height: 38px; background: #F4F2FA; display: flex; align-items: center; gap: 7px; padding: 0 14px; }
+    .wcard .chrome span { width: 10px; height: 10px; border-radius: 50%; background: #D9D4E8; }
+    .wcard .chrome .url { margin-left: 10px; font-size: 15px; color: #6B6580; background: #fff; padding: 3px 12px; border-radius: 6px; flex: 1; }
+    .wcard .shot { aspect-ratio: 960 / 520; background-size: 100% auto; background-repeat: no-repeat; background-position: top center; background-color: #F4F2FA; }
+    .wcard .cap { padding: 22px 24px 26px; }
+    .wcard .cap b { display: block; font-size: 24px; color: var(--ink); margin-bottom: 6px; }
+    .wcard .cap span { font-size: 18px; line-height: 1.5; color: #5C5670; }
+
+    /* ---------- 9. Close ---------- */
+    .s-close .logo { position: absolute; left: 160px; top: 140px; display: flex; align-items: center; gap: 18px; z-index: 2; }
+    .s-close .logo .box { width: 104px; height: 104px; border: 3px solid #fff; display: grid; place-items: center; }
+    .s-close .logo .box img { width: 66px; height: auto; }
+    .s-close .logo .w { font-weight: 700; font-size: 30px; letter-spacing: 0.2em; }
+    .s-close .logo .w .h { color: var(--lav); }
+    .s-close .big { position: absolute; left: 160px; top: 330px; z-index: 2; }
+    .s-close h2 { font-family: var(--serif); font-size: 150px; line-height: 1.02; letter-spacing: -0.02em; }
+    .s-close h2 em { font-style: italic; color: var(--lav); }
+    .s-close .big p { margin-top: 44px; font-size: 30px; color: rgba(255,255,255,0.82); }
+    .s-close .big p b { color: #fff; }
+    .s-close .contacts { position: absolute; left: 160px; right: 160px; bottom: 96px; display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; z-index: 2; }
+    .s-close .contacts a { display: flex; align-items: center; gap: 16px; font-size: 22px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+    .s-close .contacts svg { width: 30px; height: 30px; flex-shrink: 0; }
+  </style>
+</head>
+<body>
+
+  <!-- Shared gradient for decorative strokes -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="ag" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#A855F7"/><stop offset="0.5" stop-color="#7C5CF0"/><stop offset="1" stop-color="#60A5FA"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <header class="bar">
+    <a href="#top" class="brand" aria-label="Back to the first slide">
+      <img src="../asset/Ann.png" alt="Antheon logo, AN monogram in violet and blue" width="40" height="34">
+      <span>ANTHEON <span class="t">Company Profile</span></span>
+    </a>
+    <div class="actions">
+      <a class="btn btn-ghost" href="../partners.htm">Our partners</a>
+      <a class="btn btn-primary" href="antheon-company-profile.pdf" download data-cta="profile-download">Download PDF</a>
+    </div>
+  </header>
+
+  <main class="deck">
+
+    <!-- 1. Cover -->
+    <section class="frame" id="top" aria-label="Cover">
+      <div class="slide dark glow s-cover">
+        <div class="grid-lines"></div>
+        <div class="center">
+          <div class="mark"><img src="../asset/Ann.png" alt="Antheon AN monogram" width="240" height="204"></div>
+          <div class="word">ANT<span class="h">HEON</span></div>
+          <div class="sub">Systems &amp; Process Engineering</div>
+        </div>
+        <div class="foot"><span>Company Profile</span><span>antheonph.com</span></div>
+      </div>
+    </section>
+
+    <!-- 2. Tagline -->
+    <section class="frame" aria-label="Tagline">
+      <div class="slide dark s-tag">
+        <div class="photo"></div><div class="shade"></div>
+        <div class="center">
+          <h1>We engineer the systems<br>behind <em>how you run.</em></h1>
+          <svg class="swoosh" width="760" height="56" viewBox="0 0 760 56" fill="none" aria-hidden="true">
+            <path d="M8 22 C 200 8, 520 6, 752 18" stroke="url(#ag)" stroke-width="7" stroke-linecap="round"/>
+            <path d="M250 44 C 380 34, 520 34, 640 40" stroke="url(#ag)" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Our Story -->
+    <section class="frame" aria-label="Our story">
+      <div class="slide s-story dark">
+        <img class="watermark" src="../asset/Ann.png" alt="" width="240" height="204">
+        <div class="left">
+          <h2 class="title">Our Story
+            <svg class="accent-svg" width="90" height="100" viewBox="0 0 90 100" fill="none" aria-hidden="true">
+              <path d="M14 36 L60 6" stroke="url(#ag)" stroke-width="7" stroke-linecap="round"/>
+              <path d="M18 55 L82 57" stroke="url(#ag)" stroke-width="7" stroke-linecap="round"/>
+              <path d="M16 74 L58 94" stroke="url(#ag)" stroke-width="7" stroke-linecap="round"/>
+            </svg>
+          </h2>
+          <p class="lead">Antheon is a systems and process engineering firm. We map how a business actually operates, then design and build the systems behind it: custom CRMs, connected tools and AI-powered automations that remove manual work.</p>
+          <p class="lead">Most agencies deliver a website or a single automation and walk away. We work like process engineers. We find where time, data and leads leak out, simplify each process, then rebuild it as one connected system your team owns.</p>
+        </div>
+        <div class="def">
+          <div class="w">sys·tem <span>/ˈsɪs.təm/</span></div>
+          <div class="pos">noun</div>
+          <div>A set of connected parts working together as one. What we build behind every business we partner with.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Trusted By -->
+    <section class="frame" aria-label="Trusted by">
+      <div class="slide light s-trust">
+        <div class="blob" style="width:620px;height:560px;left:-180px;top:-140px;background:rgba(168,85,247,0.35)"></div>
+        <div class="blob" style="width:760px;height:520px;left:180px;bottom:-300px;background:rgba(96,165,250,0.4)"></div>
+        <div class="blob" style="width:560px;height:560px;right:-200px;top:-120px;background:rgba(96,165,250,0.42)"></div>
+        <svg class="curve" viewBox="0 0 1920 1080" fill="none" aria-hidden="true">
+          <path d="M960 -10 C 1080 140, 1500 150, 1930 40" stroke="#1A1230" stroke-width="3"/>
+          <path d="M1790 -10 C 1930 260, 1880 700, 1650 1090" stroke="#1A1230" stroke-width="3"/>
+        </svg>
+        <div class="head">
+          <h2 class="title">Trusted By
+            <svg class="loop" viewBox="0 0 660 230" fill="none" aria-hidden="true">
+              <path d="M90 30 C 260 4, 560 8, 626 70 C 690 140, 610 206, 420 216 C 240 226, 40 206, 18 140 C 2 86, 70 36, 200 22" stroke="url(#ag)" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+          </h2>
+        </div>
+        <div class="cols">
+          <p>From an e-commerce brand selling across Australia and the USA to a clinic, mentors, studios and local businesses, these partners trusted Antheon to build the systems behind how they run.</p>
+          <p>Every partnership started the same way: understanding how the business actually works, then building something that fits it, instead of bending the team around a template.</p>
+        </div>
+        <div class="logos">
+          <div class="tile"><img src="../asset/partners/natural-artform-logo.webp" alt="Natural ArtForm logo"></div>
+          <div class="tile ink"><img src="../asset/partners/optimum-exercise-physiology-logo.png" alt="Optimum Exercise Physiology logo"></div>
+          <div class="tile"><img src="../asset/partners/indie-lane-photography-logo.png" alt="Indie Lane Photography logo"></div>
+          <div class="tile wide"><img src="../asset/partners/kate-martin-mentor-logo.png" alt="Kate Martin Mentor logo"></div>
+          <div class="tile"><img src="../asset/partners/paddle-fit-perth-logo.png" alt="Paddle Fit Perth logo"></div>
+          <div class="tile wide"><img src="../asset/partners/impero-logo.png" alt="Impero logo"></div>
+          <div class="tile ink wide"><img src="../asset/partners/valery-alignment-logo.png" alt="Valery Alignment logo"></div>
+          <div class="tile square"><img src="../asset/partners/a3z-gadget-repair-shop-logo.jpg" alt="A3Z Gadget Repair Shop logo"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Footprint -->
+    <section class="frame" aria-label="Our footprint">
+      <div class="slide dark s-foot">
+        <h2 class="title">Our Footprint</h2>
+        <svg class="uline" width="460" height="40" viewBox="0 0 460 40" fill="none" aria-hidden="true">
+          <path d="M8 14 C 140 4, 320 4, 450 12" stroke="url(#ag)" stroke-width="6" stroke-linecap="round"/>
+          <path d="M120 32 C 220 24, 330 24, 420 30" stroke="url(#ag)" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+        <div class="stats">
+          <div class="st big">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12l4-4 4 2 3-2 3 1 4 3"/><path d="M6 8l-3 7 5 4 2-1"/><path d="M20 12l-3 6-4 2-3-2"/><path d="M10 14l2 2M12 12l3 3M14 11l2 2"/></svg>
+            <div><div class="n">8</div><div class="l">Partner brands<br>trust Antheon</div></div>
+          </div>
+          <div class="st">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="5" rx="1"/><rect x="13" y="10" width="8" height="11" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/></svg>
+            <div class="n">6</div><div class="l">Core<br>capabilities</div>
+          </div>
+          <div class="st">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg>
+            <div class="n">4</div><div class="l">Step build<br>process</div>
+          </div>
+          <div class="st">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>
+            <div class="n">30</div><div class="l">Minute free<br>systems audit</div>
+          </div>
+          <div class="st big">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 12l2 2 4-4M9 17h7"/></svg>
+            <div><div class="n">100%</div><div class="l">Documented and handed<br>over to your team</div></div>
+          </div>
+        </div>
+        <div class="map">
+          <img src="asset/world-dots.svg" alt="Dotted world map showing where Antheon works" width="1200" height="476">
+          <div class="pin left" style="left:31.99%;top:48.24%"><i></i><b>Philippines HQ</b></div>
+          <div class="pin left" style="left:30.29%;top:87.35%"><i></i><b>Perth</b></div>
+          <div class="pin" style="left:42.87%;top:84.57%"><i></i><b>Byron Bay</b></div>
+          <div class="pin" style="left:79%;top:27.73%"><i></i><b>United States</b></div>
+        </div>
+        <p class="note">Based in the Philippines. Building for businesses in Australia and the USA.</p>
+      </div>
+    </section>
+
+    <!-- 6. Our Services -->
+    <section class="frame" aria-label="Our services">
+      <div class="slide dark s-serv">
+        <div class="photo"></div><div class="shade"></div>
+        <div class="split-left">
+          <h2 class="title">Our Services
+            <svg class="accent-svg" width="120" height="110" viewBox="0 0 120 110" fill="none" aria-hidden="true">
+              <path d="M6 20 C 40 4, 86 10, 82 44 C 78 74, 40 70, 48 46 C 56 24, 96 40, 104 86" stroke="url(#ag)" stroke-width="5" stroke-linecap="round"/>
+              <path d="M88 76 L104 92 L114 70" stroke="url(#ag)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </h2>
+          <p class="lead">Each capability is delivered as part of one engineered system, not a disconnected service. We combine them based on where your operation actually needs support.</p>
+        </div>
+        <div class="icons">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="9.5" y="8" width="5" height="12" rx="1"/><rect x="16" y="11" width="5" height="9" rx="1"/></svg><div class="lbl">Custom CRM<br>builds</div></div>
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg><div class="lbl">Process<br>automation</div></div>
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg><div class="lbl">AI-powered<br>workflows</div></div>
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="5" rx="1"/><rect x="13" y="10" width="8" height="11" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/></svg><div class="lbl">Custom systems<br>and tools</div></div>
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1"><path d="M4 6h9M4 12h9M4 18h6"/><circle cx="19" cy="6" r="1.6"/><circle cx="19" cy="12" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><div class="lbl">Process and SOP<br>engineering</div></div>
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 8h18M7 6h.01M10 6h.01"/></svg><div class="lbl">Websites and<br>web systems</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. How We Work -->
+    <section class="frame" aria-label="How we work">
+      <div class="slide dark s-proc">
+        <div class="photo"></div><div class="shade"></div>
+        <div class="split-left">
+          <h2 class="title">How We Work
+            <svg class="accent-svg" width="110" height="80" viewBox="0 0 110 80" fill="none" aria-hidden="true">
+              <path d="M6 16 C 46 4, 84 14, 90 56" stroke="url(#ag)" stroke-width="5" stroke-linecap="round"/>
+              <path d="M74 46 L90 62 L104 42" stroke="url(#ag)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </h2>
+          <p class="lead">A clear, engineered path from understanding your operation to handing back one that runs with far less manual effort. Every project also ships with a private client dashboard, so you always know where the build stands.</p>
+        </div>
+        <div class="icons">
+          <div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M8 10.5h5M10.5 8v5"/></svg><div class="num">01</div><div class="lbl">Audit</div><p>Map your setup, systems and SOPs, and find where time and money leak out.</p></div>
+          <div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/><path d="M6 9v3h12V9M12 12v3"/></svg><div class="num">02</div><div class="lbl">Design</div><p>Simplify each process first, then architect what connects to what.</p></div>
+          <div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8"/><path d="M3 21l6-6M14.7 6.3L17 4l3 3-2.3 2.3"/></svg><div class="num">03</div><div class="lbl">Build</div><p>CRM, automations and custom tools, built as one system, not scattered parts.</p></div>
+          <div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1"><path d="M3 20h18"/><path d="M5 16l4-5 4 3 6-8"/><path d="M15 6h4v4"/></svg><div class="num">04</div><div class="lbl">Optimise</div><p>Test against real usage, refine, and document everything for your team.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Selected Work -->
+    <section class="frame" aria-label="Selected work">
+      <div class="slide light s-work">
+        <div class="blob" style="width:700px;height:600px;left:-200px;top:-200px;background:rgba(168,85,247,0.3)"></div>
+        <div class="blob" style="width:900px;height:600px;right:-260px;top:-160px;background:rgba(96,165,250,0.38)"></div>
+        <div class="blob" style="width:800px;height:500px;left:500px;bottom:-360px;background:rgba(139,92,246,0.25)"></div>
+        <svg class="curve" viewBox="0 0 1920 1080" fill="none" aria-hidden="true">
+          <path d="M1100 -10 C 1300 60, 1700 40, 1930 -6" stroke="#1A1230" stroke-width="3"/>
+          <path d="M-10 960 C 120 860, 280 900, 300 1090" stroke="#1A1230" stroke-width="3"/>
+          <path d="M1930 820 C 1780 900, 1720 980, 1700 1090" stroke="#1A1230" stroke-width="3"/>
+        </svg>
+        <div class="center-head">
+          <h2 class="title">Selected <em>Work</em></h2>
+          <svg class="uline" width="330" height="34" viewBox="0 0 330 34" fill="none" aria-hidden="true">
+            <path d="M6 22 C 110 8, 220 8, 324 16" stroke="url(#ag)" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="cards">
+          <div class="wcard"><div class="chrome"><span></span><span></span><span></span><div class="url">naturalartform.com</div></div><div class="shot" style="background-image:url('../asset/naturalartform-preview.jpg')"></div><div class="cap"><b>Natural ArtForm</b><span>Shopify store built and managed across Australia and the USA.</span></div></div>
+          <div class="wcard"><div class="chrome"><span></span><span></span><span></span><div class="url">optimumep.com.au</div></div><div class="shot" style="background-image:url('../asset/optimumep-preview.jpg')"></div><div class="cap"><b>Optimum Exercise Physiology</b><span>Multi-page clinic website with connected enquiries.</span></div></div>
+          <div class="wcard"><div class="chrome"><span></span><span></span><span></span><div class="url">indielane.com.au</div></div><div class="shot" style="background-image:url('../asset/indielane-preview.jpg')"></div><div class="cap"><b>Indie Lane Photography</b><span>Custom-built website for a Byron Bay photographer.</span></div></div>
+          <div class="wcard"><div class="chrome"><span></span><span></span><span></span><div class="url">Client dashboard</div></div><div class="shot" style="background-image:url('../asset/client-dashboard-screen.jpg')"></div><div class="cap"><b>Your project dashboard</b><span>Every build ships with a private dashboard to track progress.</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Close -->
+    <section class="frame" aria-label="Contact">
+      <div class="slide dark glow s-close">
+        <div class="grid-lines"></div>
+        <div class="logo">
+          <div class="box"><img src="../asset/Ann.png" alt="Antheon AN monogram" width="240" height="204"></div>
+          <div class="w">ANT<span class="h">HEON</span></div>
+        </div>
+        <div class="big">
+          <h2>Let's engineer<br>your <em>operation.</em></h2>
+          <svg width="900" height="60" viewBox="0 0 900 60" fill="none" aria-hidden="true" style="display:block;margin-top:14px">
+            <path d="M200 20 C 420 6, 700 6, 890 16" stroke="url(#ag)" stroke-width="7" stroke-linecap="round"/>
+            <path d="M420 46 C 560 36, 700 36, 800 42" stroke="url(#ag)" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+          <p>Book a free 30-minute <b>Systems Audit</b> at <b>book.antheonph.com</b></p>
+        </div>
+        <div class="contacts">
+          <a href="mailto:dev@antheonph.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>dev@antheonph.com</a>
+          <a href="https://wa.me/639914746063" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+63 991 474 6063</a>
+          <a href="https://www.antheonph.com/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>www.antheonph.com</a>
+          <a href="https://www.instagram.com/antheon_ph/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>@antheon_ph</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://www.antheonph.com/profile/#webpage",
+        "url": "https://www.antheonph.com/profile/",
+        "name": "Antheon Company Profile",
+        "about": { "@id": "https://www.antheonph.com/#organization" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.antheonph.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Company Profile", "item": "https://www.antheonph.com/profile/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script>
+    // Fit each 1920 x 1080 slide to the screen width
+    (function () {
+      var root = document.documentElement;
+      function fit() {
+        var w = Math.min(window.innerWidth - 32, 1920);
+        root.style.setProperty('--s', Math.max(0.1, w / 1920).toFixed(4));
+      }
+      fit();
+      window.addEventListener('resize', fit);
+      window.addEventListener('beforeprint', function () { root.style.setProperty('--s', 1); });
+      window.addEventListener('afterprint', fit);
+    })();
+
+    // Scroll reveal
+    (function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var els = document.querySelectorAll('.frame');
+      if (!('IntersectionObserver' in window) || reduce) { els.forEach(function (el) { el.classList.add('visible'); }); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+      }, { threshold: 0.08 });
+      els.forEach(function (el) { io.observe(el); });
+    })();
+
+    // Shared scroll controller: eased anchor jumps + slow momentum wheel scroll (copied from index.htm)
+    (function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var headerEl = document.querySelector('header');
+      var ctrl = { anchorActive: false, wheelRaf: null };
+
+      function easeInQuad(t) { return t * t; }
+
+      function animateScrollTo(targetY) {
+        var startY = window.pageYOffset;
+        var diff = targetY - startY;
+        if (Math.abs(diff) < 1) return;
+        var duration = Math.min(1400, Math.max(500, Math.abs(diff) * 0.7));
+        var startTime = null;
+        ctrl.anchorActive = true;
+        function step(timestamp) {
+          if (!ctrl.anchorActive) return;
+          if (startTime === null) startTime = timestamp;
+          var progress = Math.min((timestamp - startTime) / duration, 1);
+          window.scrollTo({ top: startY + diff * easeInQuad(progress), left: 0, behavior: 'instant' });
+          if (progress < 1) { requestAnimationFrame(step); } else { ctrl.anchorActive = false; }
+        }
+        requestAnimationFrame(step);
+      }
+
+      document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        var id = link.getAttribute('href').slice(1);
+        if (!id) return;
+        var target = document.getElementById(id);
+        if (!target) return;
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          var offset = headerEl ? headerEl.offsetHeight : 0;
+          var targetY = Math.max(0, target.getBoundingClientRect().top + window.pageYOffset - offset - 28);
+          if (reduce) { window.scrollTo({ top: targetY, left: 0, behavior: 'instant' }); } else { animateScrollTo(targetY); }
+          if (history.pushState) { history.pushState(null, '', '#' + id); }
+        });
+      });
+
+      if (!reduce && 'ontouchstart' in window === false) {
+        var virtualY = window.pageYOffset;
+        var targetY = window.pageYOffset;
+        function wheelLoop() {
+          virtualY += (targetY - virtualY) * 0.11;
+          if (Math.abs(targetY - virtualY) < 0.4) {
+            virtualY = targetY;
+            window.scrollTo({ top: virtualY, left: 0, behavior: 'instant' });
+            ctrl.wheelRaf = null;
+            return;
+          }
+          window.scrollTo({ top: virtualY, left: 0, behavior: 'instant' });
+          ctrl.wheelRaf = requestAnimationFrame(wheelLoop);
+        }
+        window.addEventListener('wheel', function (e) {
+          ctrl.anchorActive = false;
+          var maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+          virtualY = window.pageYOffset;
+          targetY = Math.min(maxScroll, Math.max(0, targetY + e.deltaY * 0.7));
+          e.preventDefault();
+          if (!ctrl.wheelRaf) { ctrl.wheelRaf = requestAnimationFrame(wheelLoop); }
+        }, { passive: false });
+        window.addEventListener('scroll', function () {
+          if (!ctrl.wheelRaf && !ctrl.anchorActive) { targetY = window.pageYOffset; }
+        }, { passive: true });
+      }
+    })();
+
+    window.dataLayer = window.dataLayer || [];
+    document.querySelectorAll('[data-cta]').forEach(function (el) {
+      el.addEventListener('click', function () { window.dataLayer.push({ event: 'cta_click', cta_id: el.getAttribute('data-cta') }); });
+    });
+  </script>
+</body>
+</html>
