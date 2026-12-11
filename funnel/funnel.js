@@ -102,7 +102,7 @@
     var u = new URL(a.href);
     var tags = attr.utm_source
       ? { utm_source: attr.utm_source, utm_medium: attr.utm_medium, utm_campaign: attr.utm_campaign, utm_content: attr.utm_content, utm_term: attr.utm_term }
-      : { utm_source: 'antheon-site', utm_medium: 'funnel', utm_campaign: 'tour-operator-crm', utm_content: a.getAttribute('data-cta-loc') || '' };
+      : { utm_source: 'antheon-site', utm_medium: 'funnel', utm_campaign: document.body.getAttribute('data-campaign') || 'tour-operator-crm', utm_content: a.getAttribute('data-cta-loc') || '' };
     Object.keys(tags).forEach(function (k) { if (tags[k]) u.searchParams.set(k, tags[k]); });
     a.href = u.toString();
   });
