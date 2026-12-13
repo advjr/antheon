@@ -1,16 +1,21 @@
 # Antheon
-> Antheon is a systems and process engineering company. It audits how a business runs, then designs and builds connected systems: custom CRMs, dashboards, process automations, AI-powered workflows and the websites that feed them. Antheon works fully remotely with clients abroad. Every project starts with a free, 30-minute Systems Audit call.
+> Antheon is a systems and process engineering partner, based in the Philippines and working remotely with businesses in Australia, Asia, the Middle East and the USA. It audits how a business runs, then designs and builds one connected system around it, made of four parts: website and forms, CRM and dashboards, automations, and AI help. Every engagement starts with a free 30-minute Systems Audit call.
 
 ## Key facts
-- What Antheon builds: custom CRMs, dashboards, process automation, AI workflows, custom tools, process and SOP engineering, and websites connected to those systems.
-- How it works: Audit, Design, Build, Optimise.
+- What Antheon is: a systems and process engineering partner, not a web design agency. The website is one part of a connected system.
+- The four parts: (1) Website and forms that capture every enquiry with the right details. (2) CRM and dashboards: one source of truth for leads, clients and jobs. (3) Automations: confirmations, reminders, assignments and follow-ups that run on their own. (4) AI help: drafts replies, summarises enquiries and routes work, with the team approving what goes out.
+- Who it is for: growing businesses that have outgrown spreadsheets, shared inboxes and disconnected tools. Industry pages exist for clinics and tour operators; any service business that runs on enquiries, bookings and follow-ups fits.
+- How it works, five steps: Audit (map how work really moves), Diagnose (find the bottlenecks), Design (plan the system), Build (website, CRM, automations and AI built and connected), Optimise (refine as the business grows).
 - Ways to engage: Systems Audit (free, 30-minute call), System Build (custom, quoted after the audit), Ongoing Partner (monthly retainer).
+- Tools: works with what the business already uses, such as WordPress, Shopify, Squarespace, Gmail, Outlook, WhatsApp, HubSpot, Zoho, Pipedrive, Zapier, Make, n8n, Mailchimp, MailerLite and Google Sheets.
 - Ownership: everything Antheon builds lives in the client's own accounts and is documented, with no lock-in.
-- AI: applied only where it saves real time inside a workflow. The tour operator dashboard's AI assistant reads data but cannot change it.
+- AI: applied only where it saves real time inside a workflow, with a person approving what goes to clients. The tour operator dashboard's AI assistant reads data but cannot change it.
+- Track record: 13+ partner brands across Australia, Asia, the Middle East and the USA.
+- Founder: Anthony De Vera Jr. (https://www.antheonph.com/resume/index.html).
 - Replies: between 8 AM and 10 PM Philippine Time (GMT+8).
 
 ## Pages
-- [Home](https://www.antheonph.com/): what Antheon does, capabilities, process, engagements and FAQ.
+- [Home](https://www.antheonph.com/): what Antheon is, the four parts of a system, the five-step process, tools, industries, client work, video reviews, ways to engage, FAQ and contact.
 - [Tour operator CRM dashboard](https://www.antheonph.com/tour-operator-crm-dashboard.htm): one live screen for tour and travel businesses with six tabs (Overview, Pipeline, Departures, Travellers, Inbox, Insights), alerts, automations and a read-only AI assistant. Built for a tour company in Australia.
 - [Clinic admin systems](https://www.antheonph.com/clinic-systems/): for dental and allied health clinics. Antheon maps how the front desk handles enquiries, bookings, reminders and follow-ups, then builds one connected system (website and forms, clinic CRM, automations, AI help) that works alongside practice software such as Cliniko, Nookal, Dentalhub, HotDoc and HealthEngine. Starts with a free Systems Audit at https://book.antheonph.com/.
 - [Projects](https://www.antheonph.com/projects/index.html): selected client builds.
