@@ -31,7 +31,7 @@ All yellow placeholders are resolved on both funnel pages.
 | Real result | **Held.** An HTML comment in the Real example section marks where one client-approved result goes |
 
 **Still open**
-- [ ] Replace `GTM-XXXXXXX` on every page (homepage, funnel, thank-you, privacy, blog)
+- [x] GTM container GTM-MZ2C3CM3 installed on every page (homepage, funnel, thank-you, privacy, blog, clinic, partners). GA4: G-60WG0ZVRX5, configured inside GTM.
 - [ ] Create MailerLite custom fields `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `referrer` and `landing_page`
 - [ ] Privacy policy defaults I chose: enquiries kept for up to 24 months, privacy requests answered within 30 days. Change them if you prefer, and have the policy reviewed by a lawyer if you take on regulated clients
 - [ ] Create the 1200x1200 OG image (section 7)
