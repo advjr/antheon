@@ -13,15 +13,15 @@
   })(window,document,'script','dataLayer','GTM-MZ2C3CM3');</script>
   <!-- End Google Tag Manager -->
 
-  <title>Clinic admin systems | Antheon</title>
-  <meta name="description" content="We map how your clinic handles enquiries, bookings, reminders and follow-ups, then build one connected system around it. Book a free Systems Audit.">
+  <title>Clinic Admin Systems for Dental and Allied Health | Antheon</title>
+  <meta name="description" content="We map how your clinic handles enquiries, bookings, reminders and follow-ups, then build one connected system alongside your practice software. Free 30-minute audit.">
   <link rel="canonical" href="https://www.antheonph.com/clinic-systems/">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Antheon">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Every enquiry answered. Every follow-up sent.">
-  <meta property="og:description" content="We map how your clinic handles enquiries, bookings, reminders and follow-ups, then build one connected system around it. Book a free Systems Audit.">
+  <meta property="og:description" content="We map how your clinic handles enquiries, bookings, reminders and follow-ups, then build one connected system alongside your practice software. Free 30-minute audit.">
   <meta property="og:image" content="https://www.antheonph.com/clinic-systems/images/clinic-systems-og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -31,24 +31,27 @@
   <meta property="og:locale" content="en_AU">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Every enquiry answered. Every follow-up sent.">
-  <meta name="twitter:description" content="We map how your clinic handles enquiries, bookings, reminders and follow-ups, then build one connected system around it. Book a free Systems Audit.">
+  <meta name="twitter:description" content="We map how your clinic handles enquiries, bookings, reminders and follow-ups, then build one connected system alongside your practice software. Free 30-minute audit.">
   <meta name="twitter:image" content="https://www.antheonph.com/clinic-systems/images/clinic-systems-og.jpg">
 
   <link rel="icon" type="image/png" href="/asset/Ann.png">
   <link rel="apple-touch-icon" href="/asset/Ann.png">
   <meta name="theme-color" content="#1A1230">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="dns-prefetch" href="https://www.googletagmanager.com">
   <link rel="preload" as="image" type="image/webp" href="/clinic-systems/images/clinic-front-desk-calm-practice-manager-mobile.webp" media="(max-width: 767px)" fetchpriority="high">
   <link rel="preload" as="image" type="image/webp" href="/clinic-systems/images/clinic-front-desk-calm-practice-manager.webp"
         imagesrcset="/clinic-systems/images/clinic-front-desk-calm-practice-manager-960.webp 960w, /clinic-systems/images/clinic-front-desk-calm-practice-manager.webp 1536w"
         imagesizes="100vw" media="(min-width: 768px)" fetchpriority="high">
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="/asset/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/asset/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/asset/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/blog/blog.css">
   <link rel="stylesheet" href="/funnel/funnel.css">
   <style>
+    @font-face { font-family: 'Instrument Sans'; font-style: normal; font-weight: 400 700; font-stretch: 100%; font-display: swap; src: url(/asset/fonts/instrument-sans-latin.woff2) format('woff2'); }
+    @font-face { font-family: 'Instrument Serif'; font-style: normal; font-weight: 400; font-display: swap; src: url(/asset/fonts/instrument-serif-latin.woff2) format('woff2'); }
+    @font-face { font-family: 'Instrument Serif'; font-style: italic; font-weight: 400; font-display: swap; src: url(/asset/fonts/instrument-serif-italic-latin.woff2) format('woff2'); }
     /* Clinic systems landing page. Reuses blog.css tokens and funnel.css header, footer and sticky CTA. */
     .cs-eyebrow { display: block; font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brand-violet); margin-bottom: 14px; line-height: 1.4; }
     .cs h1 em, .cs h2 em { font-style: italic; color: var(--brand-violet); }
@@ -114,7 +117,7 @@
     .works-scene p { color: #4A4A55; }
     .names { display: flex; flex-wrap: wrap; row-gap: 4px; margin-top: 22px; font-size: 18px; font-weight: 600; color: var(--text); letter-spacing: 0.01em; line-height: 1.6; }
     .names span { white-space: nowrap; }
-    .names span + span::before { content: "\00B7"; margin: 0 8px; color: var(--brand-violet); }
+    .names span:not(:last-child)::after { content: "\00B7"; margin: 0 8px; color: var(--brand-violet); }
     @media (max-width: 767px) { .names { font-size: 16px; } }
 
     /* Standard sections */
@@ -174,6 +177,101 @@
     @media (max-width: 899px) { .proof { grid-template-columns: 1fr; gap: 28px; } .proof h2 { font-size: 32px; } }
     @media (max-width: 767px) { .proof .text-link { font-size: 16px; } }
 
+    /* Reassurance ticks under each booking button */
+    .ticks { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 18px; }
+    .ticks li { display: inline-flex; align-items: center; gap: 7px; font-size: 15px; font-weight: 500; color: #3F3F48; }
+    .ticks svg { width: 16px; height: 16px; color: #16A34A; flex-shrink: 0; }
+    @media (max-width: 767px) { .ticks { gap: 6px 16px; } .ticks li { font-size: 14px; } }
+
+    /* At a glance */
+    .glance { padding: 36px 0; border-bottom: 1px solid var(--border); background: #fff; }
+    .glance dl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
+    .glance dl > div { padding: 4px 26px; border-left: 1px solid var(--border); }
+    .glance dl > div:first-child { border-left: 0; padding-left: 0; }
+    .glance dt { font-size: 14px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--brand-violet); margin-bottom: 8px; }
+    .glance dd { font-size: 17px; line-height: 1.55; color: var(--text); }
+    @media (max-width: 1023px) { .glance dl { grid-template-columns: 1fr 1fr; gap: 22px 0; } .glance dl > div:nth-child(3) { border-left: 0; padding-left: 0; } }
+    @media (max-width: 599px) { .glance dl { grid-template-columns: 1fr; gap: 18px; } .glance dl > div { border-left: 0; padding: 0; } .glance dt { font-size: 13px; } .glance dd { font-size: 16px; } }
+
+    /* Before and after */
+    .ba { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .ba-col { border-radius: 18px; padding: 30px 28px; border: 1px solid var(--border); background: #fff; }
+    .ba-col.after { border-color: #DCCDFB; background: linear-gradient(160deg, #FBF8FF, #F3F7FF); }
+    .ba-col h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 22px; margin-bottom: 20px; }
+    .ba-col h3 .pill { font-family: var(--font-body); font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 10px; border-radius: 99px; }
+    .ba-col.before h3 .pill { background: #FDECEC; color: #B42318; }
+    .ba-col.after h3 .pill { background: #E9F8EF; color: #11703A; }
+    .ba-col ol { list-style: none; display: grid; gap: 16px; }
+    .ba-col li { display: grid; grid-template-columns: 112px 1fr; gap: 14px; font-size: 17px; line-height: 1.55; color: var(--text); }
+    .ba-col li b { font-weight: 700; font-size: 15px; color: var(--text-muted); padding-top: 1px; }
+    .ba-col.after li b { color: var(--brand-violet); }
+    .ba-col li.end { font-weight: 600; }
+    .ba-col.before li.end { color: #B42318; }
+    .ba-col.after li.end { color: #11703A; }
+    .ba-note { margin-top: 18px; font-size: 15px; color: var(--text-muted); }
+    @media (max-width: 899px) { .ba { grid-template-columns: 1fr; } }
+    @media (max-width: 599px) { .ba-col { padding: 24px 20px; } .ba-col li { grid-template-columns: 1fr; gap: 2px; font-size: 16px; } .ba-col h3 { font-size: 20px; } }
+
+    /* What happens when you book */
+    .steps3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; list-style: none; counter-reset: s; }
+    .steps3 li { counter-increment: s; position: relative; background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 28px 24px 26px; }
+    .steps3 li::before { content: counter(s); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--brand-ink); color: #fff; font-weight: 700; font-size: 17px; margin-bottom: 16px; }
+    .steps3 h3 { font-size: 22px; margin-bottom: 8px; }
+    .steps3 p { font-size: 17px; line-height: 1.6; color: var(--text-muted); }
+    .book-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-top: 36px; }
+    .book-row .ticks { margin-top: 0; }
+    @media (max-width: 899px) { .steps3 { grid-template-columns: 1fr; } }
+    @media (max-width: 767px) { .steps3 h3 { font-size: 20px; } .steps3 p { font-size: 16px; } .book-row .btn { width: 100%; } }
+
+    /* Who you will talk to */
+    .founder { display: grid; grid-template-columns: 140px 1fr; gap: 28px; align-items: center; margin-top: 40px; padding: 28px; border-radius: 18px; background: var(--brand-ink); color: #fff; }
+    .founder img { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; border: 3px solid rgba(255,255,255,0.18); }
+    .founder .k { font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C4A5FF; }
+    .founder h3 { font-size: 26px; color: #fff; margin: 6px 0 8px; }
+    .founder p { font-size: 17px; line-height: 1.6; color: #D9D4E8; max-width: 640px; }
+    .founder a { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 599px) { .founder { grid-template-columns: 1fr; padding: 24px 20px; gap: 16px; } .founder img { width: 96px; height: 96px; } .founder h3 { font-size: 22px; } .founder p { font-size: 16px; } }
+
+    /* Is this for you */
+    .fit { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .fit-col { border-radius: 18px; padding: 30px 28px; background: #fff; border: 1px solid var(--border); }
+    .fit-col h3 { font-size: 22px; margin-bottom: 18px; }
+    .fit-col ul { list-style: none; display: grid; gap: 14px; }
+    .fit-col li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; font-size: 17px; line-height: 1.55; }
+    .fit-col li svg { width: 20px; height: 20px; margin-top: 3px; }
+    .fit-col.yes li svg { color: #16A34A; }
+    .fit-col.no li svg { color: #B42318; }
+    .fit .fit-col li::before { content: none; }
+    .fit .fit-col li { padding-left: 0; position: static; }
+    @media (max-width: 899px) { .fit { grid-template-columns: 1fr; } }
+    @media (max-width: 599px) { .fit-col { padding: 24px 20px; } .fit-col li { font-size: 16px; } .fit-col h3 { font-size: 20px; } }
+
+    /* Video reviews */
+    .revs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 8px; }
+    .rev { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; margin: 0; }
+    .rev-play { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; padding: 0; cursor: pointer; background: #0F0B1F; overflow: hidden; }
+    .rev-play img { width: 100%; height: 100%; object-fit: cover; opacity: 0.88; transition: opacity 0.25s ease, transform 0.4s ease; }
+    .rev-play:hover img { opacity: 1; transform: scale(1.03); }
+    .rev-play .pl { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 58px; height: 58px; border-radius: 50%; background: rgba(255,255,255,0.95); display: grid; place-items: center; box-shadow: 0 10px 30px -8px rgba(0,0,0,0.5); }
+    .rev-play .pl svg { width: 22px; height: 22px; margin-left: 3px; color: var(--brand-ink); }
+    .rev-play:focus-visible { outline: 3px solid var(--brand-violet); outline-offset: 3px; }
+    .rev blockquote { padding: 22px 22px 8px; margin: 0; font-size: 17px; line-height: 1.6; color: var(--text); flex: 1; }
+    .rev figcaption { padding: 0 22px 22px; font-size: 15px; color: var(--text-muted); }
+    .rev figcaption b { color: var(--text); font-weight: 700; }
+    dialog.vid { border: 0; padding: 0; background: #000; border-radius: 14px; width: min(960px, 92vw); max-height: 90vh; overflow: visible; }
+    dialog.vid::backdrop { background: rgba(10,8,20,0.8); }
+    dialog.vid video { display: block; width: 100%; max-height: 86vh; border-radius: 14px; background: #000; }
+    dialog.vid .x { position: absolute; top: -48px; right: 0; width: 40px; height: 40px; border-radius: 50%; border: 0; background: #fff; cursor: pointer; display: grid; place-items: center; }
+    dialog.vid .x svg { width: 18px; height: 18px; color: var(--brand-ink); }
+    @media (max-width: 899px) { .revs { grid-template-columns: 1fr; } }
+    @media (max-width: 767px) { .rev blockquote { font-size: 16px; } }
+
+    /* FAQ */
+    .cs-faq { max-width: 860px; }
+    .cs-faq .faq-i h3 { margin: 0; font-size: 20px; font-family: var(--font-body); }
+    .cs-faq .faq-p p { font-size: 18px; line-height: 1.7; color: var(--text-muted); margin: 0 0 12px; }
+    @media (max-width: 767px) { .cs-faq .faq-i h3 { font-size: 17px; } .cs-faq .faq-p p { font-size: 16px; } }
+
     @media (prefers-reduced-motion: reduce) {
       .part, .browser, .browser img { transition: none; }
       .part:hover, .browser:hover, .browser:hover img { transform: none; }
@@ -203,10 +301,11 @@
           <div class="inner hero-in">
             <span class="cs-eyebrow">For dental and allied health clinics</span>
             <h1 id="hero-title">Every enquiry answered. Every follow-up <em>sent.</em></h1>
-            <p>We map how your front desk actually works, then build the system behind it: enquiries, bookings, reminders and follow-ups in one place.</p>
+            <p>We map how your front desk handles enquiries, bookings, reminders and follow-ups, then build one connected system around it, alongside your practice software.</p>
             <div class="f-actions" style="justify-content:flex-start">
               <a href="https://book.antheonph.com/" data-book class="btn btn-primary" data-cta-loc="hero" data-cta-label="Book a free Systems Audit">Book a free Systems Audit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             </div>
+            <ul class="ticks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free 30-minute video call</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No obligation to build</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Keeps your practice software</li></ul>
           </div>
         </div>
       </div>
@@ -220,6 +319,18 @@
         </picture>
       </div>
       <div class="shade shade-light" aria-hidden="true"></div>
+    </section>
+
+    <!-- 1b. AT A GLANCE -->
+    <section class="glance" aria-label="Clinic systems at a glance">
+      <div class="container">
+        <dl class="reveal">
+          <div><dt>What it is</dt><dd>A connected admin system: web forms, a clinic CRM, automations and AI help.</dd></div>
+          <div><dt>Who it&rsquo;s for</dt><dd>Owners and practice managers of dental and allied health clinics.</dd></div>
+          <div><dt>What it fixes</dt><dd>Enquiries that wait, details typed twice and follow-ups that rely on memory.</dd></div>
+          <div><dt>How to start</dt><dd>A free 30-minute Systems Audit call. No obligation to build.</dd></div>
+        </dl>
+      </div>
     </section>
 
     <!-- 2. WHERE TIME GOES -->
@@ -248,6 +359,37 @@
         </picture>
       </div>
       <div class="shade shade-dark" aria-hidden="true"></div>
+    </section>
+
+    <!-- 2b. BEFORE AND AFTER -->
+    <section class="cs-sec" id="example" aria-labelledby="example-title">
+      <div class="container">
+        <div class="cs-head reveal">
+          <span class="cs-eyebrow">What changes</span>
+          <h2 id="example-title">One new patient enquiry, <em>before and after.</em></h2>
+        </div>
+        <div class="ba">
+          <div class="ba-col before reveal">
+            <h3><span class="pill">Today</span> Waiting on someone</h3>
+            <ol>
+              <li><b>7:40 PM</b><span>A new patient sends a web enquiry. It lands in a shared inbox.</span></li>
+              <li><b>Next morning</b><span>Someone reads it between phone calls and patients at the desk.</span></li>
+              <li><b>Mid-morning</b><span>Their details are typed into the practice software by hand.</span></li>
+              <li class="end"><b>11:00 AM</b><span>The callback goes out. The patient has already booked elsewhere.</span></li>
+            </ol>
+          </div>
+          <div class="ba-col after reveal">
+            <h3><span class="pill">With the system</span> Handled on time</h3>
+            <ol>
+              <li><b>7:40 PM</b><span>The enquiry is saved to your clinic CRM with where it came from.</span></li>
+              <li><b>7:41 PM</b><span>The patient gets a friendly reply with a link to book.</span></li>
+              <li><b>8:00 AM</b><span>It sits at the top of today&rsquo;s list, with an AI-drafted reply ready for your team to check.</span></li>
+              <li class="end"><b>2 days later</b><span>Not booked yet? A follow-up goes out on its own.</span></li>
+            </ol>
+          </div>
+        </div>
+        <p class="ba-note reveal">An illustrative example. In the audit we map your clinic&rsquo;s real steps and timings.</p>
+      </div>
     </section>
 
     <!-- 3. WHAT WE BUILD -->
@@ -310,12 +452,40 @@
       <div class="shade shade-cream" aria-hidden="true"></div>
     </section>
 
+    <!-- 3c. WHAT HAPPENS WHEN YOU BOOK -->
+    <section class="cs-sec" id="audit" aria-labelledby="audit-title">
+      <div class="container">
+        <div class="cs-head reveal">
+          <span class="cs-eyebrow">Your free Systems Audit</span>
+          <h2 id="audit-title">What happens when you <em>book.</em></h2>
+          <p>Thirty minutes, one video call, and you leave knowing exactly where your front desk loses time.</p>
+        </div>
+        <ol class="steps3">
+          <li class="reveal"><h3>Pick a time</h3><p>Choose a 30-minute slot that suits you. It is a Google Meet video call, nothing to install.</p></li>
+          <li class="reveal"><h3>We map your front desk</h3><p>We walk through how enquiries, bookings, reminders and follow-ups move today, and where they stall.</p></li>
+          <li class="reveal"><h3>You get a written plan</h3><p>Where enquiries wait and what to fix first. If you want us to build it, the scope and exact cost before anything starts.</p></li>
+        </ol>
+        <div class="book-row reveal">
+          <a href="https://book.antheonph.com/" data-book class="btn btn-primary" data-cta-loc="audit-steps" data-cta-label="Book a free Systems Audit">Book a free Systems Audit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <ul class="ticks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free 30-minute video call</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No obligation to build</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Keeps your practice software</li></ul>
+        </div>
+        <div class="founder reveal">
+          <img src="/clinic-systems/images/anthony-de-vera-jr-founder.webp" width="320" height="320" loading="lazy" decoding="async" alt="Anthony De Vera Jr., founder of Antheon">
+          <div>
+            <span class="k">Who you&rsquo;ll talk to</span>
+            <h3>Anthony De Vera Jr., founder</h3>
+            <p>You speak with the person who builds your system, from the audit through to launch. Anthony has built websites, enquiry systems and automations for 13+ brands across Australia, Asia, the Middle East and the USA, including Optimum Exercise Physiology. <a href="/resume/index.html">See his background</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 4. HOW IT WORKS -->
     <section class="cs-sec tint" id="how" aria-labelledby="how-title">
       <div class="container">
         <div class="cs-head reveal">
-          <span class="cs-eyebrow">How it works</span>
-          <h2 id="how-title">We understand the process first and build the system second.</h2>
+          <span class="cs-eyebrow">If you go ahead</span>
+          <h2 id="how-title">How we build it: process first, system second.</h2>
         </div>
         <ol class="method">
           <li class="reveal"><h3>Audit</h3><p>We map how enquiries, bookings and follow-ups move through your clinic today.</p></li>
@@ -349,6 +519,125 @@
       </div>
     </section>
 
+    <!-- 5b. REVIEWS -->
+    <section class="cs-sec tint" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="cs-head reveal">
+          <span class="cs-eyebrow">Video reviews</span>
+          <h2 id="reviews-title">What clients say about <em>working with Anthony.</em></h2>
+        </div>
+        <div class="revs">
+          <figure class="rev reveal">
+            <button type="button" class="rev-play" data-vid="/asset/testimonials/mark.mp4" data-title="Mark Stewart, Paddle Fit Perth" aria-label="Play video review from Mark Stewart, Paddle Fit Perth">
+              <img src="/asset/testimonials/mark-poster.jpg" width="960" height="540" loading="lazy" decoding="async" alt="">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+            </button>
+            <blockquote>&ldquo;He&rsquo;s always on time&hellip; And he&rsquo;s just made my life so much easier.&rdquo;</blockquote>
+            <figcaption><b>Mark Stewart</b>, Director, Paddle Fit Perth</figcaption>
+          </figure>
+          <figure class="rev reveal">
+            <button type="button" class="rev-play" data-vid="/asset/testimonials/kate.mp4" data-title="Kate, Kate Martin Mentor" aria-label="Play video review from Kate, Kate Martin Mentor">
+              <img src="/asset/testimonials/kate-poster.jpg" width="960" height="540" loading="lazy" decoding="async" alt="">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+            </button>
+            <blockquote>&ldquo;He is outstanding in his communication and he&rsquo;s outstanding in his work.&rdquo;</blockquote>
+            <figcaption><b>Kate</b>, Kate Martin Mentor</figcaption>
+          </figure>
+          <figure class="rev reveal">
+            <button type="button" class="rev-play" data-vid="/asset/testimonials/valery.mp4" data-title="Val, Valery Alignment" aria-label="Play video review from Val, Valery Alignment">
+              <img src="/asset/testimonials/valery-poster.jpg" width="960" height="540" loading="lazy" decoding="async" alt="">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+            </button>
+            <blockquote>&ldquo;He&rsquo;s so efficient in how he works and really fast to adjust and change things based on my requests.&rdquo;</blockquote>
+            <figcaption><b>Val</b>, Valery Alignment</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. IS THIS FOR YOU -->
+    <section class="cs-sec" id="fit" aria-labelledby="fit-title">
+      <div class="container">
+        <div class="cs-head reveal">
+          <span class="cs-eyebrow">Is this for you?</span>
+          <h2 id="fit-title">A quick check before you book.</h2>
+        </div>
+        <div class="fit">
+          <div class="fit-col yes reveal">
+            <h3>A good fit if</h3>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>You run or manage a dental or allied health clinic with a busy front desk</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Enquiries come in by web form, phone, email and social media</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Follow-ups and recalls depend on someone remembering</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>You want to keep the practice software you already use</span></li>
+            </ul>
+          </div>
+          <div class="fit-col no reveal">
+            <h3>Not the right fit if</h3>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>You want to replace your practice management software. We connect to it, we don&rsquo;t replace it.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>You only want a new-look website with nothing connected behind it</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>You are looking for clinical or treatment software</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6b. FAQ -->
+    <section class="cs-sec tint" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="cs-head reveal">
+          <span class="cs-eyebrow">Questions</span>
+          <h2 id="faq-title">Straight answers before you book.</h2>
+        </div>
+        <div class="faq cs-faq reveal">
+          <div class="faq-i">
+            <h3><button type="button" class="faq-b" aria-expanded="false" aria-controls="faq-1" id="faq-q-1">Do we have to change our practice software?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></h3>
+            <div class="faq-p" id="faq-1" role="region" aria-labelledby="faq-q-1" hidden>
+              <p>No. We work alongside Cliniko, Nookal, Dentalhub, HotDoc, HealthEngine and similar tools. Your practice software stays the home for appointments and clinical records.</p>
+              <p>We connect the parts it can&rsquo;t see: web, phone and social enquiries that never get booked, follow-ups that aren&rsquo;t appointments, and reporting you build by hand. Where a tool has a supported integration we connect to it. Where it doesn&rsquo;t, we design around it and tell you during the audit.</p>
+            </div>
+          </div>
+          <div class="faq-i">
+            <h3><button type="button" class="faq-b" aria-expanded="false" aria-controls="faq-2" id="faq-q-2">What does it cost?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></h3>
+            <div class="faq-p" id="faq-2" role="region" aria-labelledby="faq-q-2" hidden>
+              <p>The Systems Audit is free: a 30-minute call with no obligation to build.</p>
+              <p>The build is quoted after the audit, once the scope is clear, so you see the exact cost before anything starts. You can begin with one part, for example enquiries and follow-ups, and add the rest later. Ongoing support is available as a monthly retainer if you want it.</p>
+            </div>
+          </div>
+          <div class="faq-i">
+            <h3><button type="button" class="faq-b" aria-expanded="false" aria-controls="faq-3" id="faq-q-3">How long does a build take?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></h3>
+            <div class="faq-p" id="faq-3" role="region" aria-labelledby="faq-q-3" hidden>
+              <p>It depends on how many parts you need and which tools are involved. One part, such as a web form connected to a CRM with automatic replies, is much quicker than a full system with AI help.</p>
+              <p>The written plan you get after the audit includes a timeline, so you know before you commit.</p>
+            </div>
+          </div>
+          <div class="faq-i">
+            <h3><button type="button" class="faq-b" aria-expanded="false" aria-controls="faq-4" id="faq-q-4">What about patient privacy?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></h3>
+            <div class="faq-p" id="faq-4" role="region" aria-labelledby="faq-q-4" hidden>
+              <p>Everything we build lives in your clinic&rsquo;s own accounts, not ours, and is documented so your team owns it. Clinical records stay in your practice software. The admin system only handles what the workflow needs, such as names, contact details and the type of enquiry.</p>
+              <p>AI drafts are checked by your team before anything is sent. We go through your clinic&rsquo;s privacy requirements during the audit, before anything is built.</p>
+            </div>
+          </div>
+          <div class="faq-i">
+            <h3><button type="button" class="faq-b" aria-expanded="false" aria-controls="faq-5" id="faq-q-5">Who will we work with, and where are you based?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></h3>
+            <div class="faq-p" id="faq-5" role="region" aria-labelledby="faq-q-5" hidden>
+              <p>You work directly with Anthony De Vera Jr., Antheon&rsquo;s founder, from the audit through to launch. Antheon is based in the Philippines and works remotely with clients in Australia, Asia, the Middle East and the USA.</p>
+              <p>We reply between 8 AM and 10 PM Philippine time, which covers most of the Australian working day.</p>
+            </div>
+          </div>
+          <div class="faq-i">
+            <h3><button type="button" class="faq-b" aria-expanded="false" aria-controls="faq-6" id="faq-q-6">What should we prepare for the audit?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></h3>
+            <div class="faq-p" id="faq-6" role="region" aria-labelledby="faq-q-6" hidden>
+              <p>Nothing formal. It helps to know roughly where your enquiries come from and which tools your front desk uses each day.</p>
+              <p>If your processes aren&rsquo;t written down, that is normal. Mapping them is part of the audit.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 7. FINAL CALL TO ACTION -->
     <section class="scene final-scene" id="book" aria-labelledby="book-title">
       <div class="scene-copy">
@@ -356,8 +645,9 @@
           <div class="inner reveal">
             <span class="cs-eyebrow">Free Systems Audit</span>
             <h2 id="book-title">See where your clinic&rsquo;s enquiries wait.</h2>
-            <p>A free 30 minute Systems Audit. We map how you work today and show where time and enquiries are lost.</p>
+            <p>A free 30-minute Systems Audit. We map how you work today and show where time and enquiries are lost.</p>
             <a href="https://book.antheonph.com/" data-book class="btn btn-primary" data-cta-loc="final" data-cta-label="Book a free Systems Audit">Book a free Systems Audit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <ul class="ticks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free 30-minute video call</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No obligation to build</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Keeps your practice software</li></ul>
           </div>
         </div>
       </div>
@@ -384,13 +674,18 @@
         <div class="links">
           <a href="/privacy.htm">Privacy policy</a>
           <a href="mailto:dev@antheonph.com" data-email-link="footer">dev@antheonph.com</a>
-          <a href="/index.htm#process">How we work</a>
-          <a href="/index.htm#work-tease">Projects</a>
+          <a href="/index.htm#how">How we work</a>
+          <a href="/index.htm#work">Projects</a>
         </div>
       </div>
       <div class="foot-bottom"><span>© 2026 Antheon. Engineered for how you operate.</span></div>
     </div>
   </footer>
+
+  <dialog class="vid" id="vidDialog" aria-label="Video review">
+    <button type="button" class="x" id="vidClose" aria-label="Close video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <video id="vidPlayer" controls playsinline preload="none"></video>
+  </dialog>
 
   <a href="https://book.antheonph.com/" data-book class="sticky-cta" id="stickyCta" data-cta-loc="sticky" data-cta-label="Book a free Systems Audit" aria-hidden="true" tabindex="-1">Book a free Systems Audit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 
@@ -405,7 +700,8 @@
         "url": "https://www.antheonph.com/",
         "logo": { "@type": "ImageObject", "url": "https://www.antheonph.com/asset/Ann.png", "width": 240, "height": 204 },
         "email": "dev@antheonph.com",
-        "description": "Systems and process engineering company building custom CRMs, automations and AI-powered workflows."
+        "description": "Systems and process engineering partner that audits how a business runs, then builds one connected system: website and forms, CRM and dashboards, automations and AI help.",
+        "founder": { "@type": "Person", "name": "Anthony De Vera Jr.", "url": "https://www.antheonph.com/resume/index.html" }
       },
       {
         "@type": "Service",
@@ -427,14 +723,69 @@
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI help", "description": "Drafts replies and summarises enquiries for your team to check." } }
           ]
         },
-        "potentialAction": { "@type": "ReserveAction", "name": "Book a free Systems Audit", "target": "https://book.antheonph.com/" }
+        "potentialAction": { "@type": "ReserveAction", "name": "Book a free Systems Audit", "target": "https://book.antheonph.com/" },
+        "offers": { "@type": "Offer", "name": "Free Systems Audit", "description": "A free 30-minute video call that maps how your clinic handles enquiries, bookings, reminders and follow-ups, with a written plan afterwards.", "price": "0", "priceCurrency": "AUD", "url": "https://book.antheonph.com/" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.antheonph.com/clinic-systems/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do we have to change our practice software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. We work alongside Cliniko, Nookal, Dentalhub, HotDoc, HealthEngine and similar tools. Your practice software stays the home for appointments and clinical records. We connect the parts it can’t see: web, phone and social enquiries that never get booked, follow-ups that aren’t appointments, and reporting you build by hand. Where a tool has a supported integration we connect to it. Where it doesn’t, we design around it and tell you during the audit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does it cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Systems Audit is free: a 30-minute call with no obligation to build. The build is quoted after the audit, once the scope is clear, so you see the exact cost before anything starts. You can begin with one part, for example enquiries and follow-ups, and add the rest later. Ongoing support is available as a monthly retainer if you want it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does a build take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on how many parts you need and which tools are involved. One part, such as a web form connected to a CRM with automatic replies, is much quicker than a full system with AI help. The written plan you get after the audit includes a timeline, so you know before you commit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What about patient privacy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Everything we build lives in your clinic’s own accounts, not ours, and is documented so your team owns it. Clinical records stay in your practice software. The admin system only handles what the workflow needs, such as names, contact details and the type of enquiry. AI drafts are checked by your team before anything is sent. We go through your clinic’s privacy requirements during the audit, before anything is built."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who will we work with, and where are you based?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You work directly with Anthony De Vera Jr., Antheon’s founder, from the audit through to launch. Antheon is based in the Philippines and works remotely with clients in Australia, Asia, the Middle East and the USA. We reply between 8 AM and 10 PM Philippine time, which covers most of the Australian working day."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should we prepare for the audit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nothing formal. It helps to know roughly where your enquiries come from and which tools your front desk uses each day. If your processes aren’t written down, that is normal. Mapping them is part of the audit."
+            }
+          }
+        ]
       },
       {
         "@type": "WebPage",
         "@id": "https://www.antheonph.com/clinic-systems/#webpage",
         "url": "https://www.antheonph.com/clinic-systems/",
-        "name": "Clinic admin systems | Antheon",
-        "description": "We map how your clinic handles enquiries, bookings, reminders and follow-ups, then build one connected system around it. Book a free Systems Audit.",
+        "name": "Clinic Admin Systems for Dental and Allied Health | Antheon",
+        "description": "We map how your clinic handles enquiries, bookings, reminders and follow-ups, then build one connected system alongside your practice software. Free 30-minute audit.",
         "inLanguage": "en-AU",
         "isPartOf": { "@type": "WebSite", "url": "https://www.antheonph.com/", "name": "Antheon" },
         "about": { "@id": "https://www.antheonph.com/clinic-systems/#service" },
@@ -459,6 +810,23 @@
       var p = e.target.closest('[data-proof-link]');
       if (p) (window.dataLayer = window.dataLayer || []).push({ event: 'proof_open', proof: 'optimumep', proof_location: p.getAttribute('data-proof-link') });
     });
+
+    // Video reviews: nothing loads until the visitor presses play.
+    (function () {
+      var dlg = document.getElementById('vidDialog'), player = document.getElementById('vidPlayer'), close = document.getElementById('vidClose');
+      if (!dlg || !player || typeof dlg.showModal !== 'function') return;
+      document.querySelectorAll('.rev-play').forEach(function (b) {
+        b.addEventListener('click', function () {
+          player.src = b.getAttribute('data-vid');
+          dlg.showModal();
+          var pr = player.play(); if (pr && pr.catch) pr.catch(function () {});
+          (window.dataLayer = window.dataLayer || []).push({ event: 'video_play', video_title: b.getAttribute('data-title') });
+        });
+      });
+      close.addEventListener('click', function () { dlg.close(); });
+      dlg.addEventListener('close', function () { player.pause(); player.removeAttribute('src'); player.load(); });
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+    })();
   </script>
   <script src="/blog/blog.js" defer></script>
   <script src="/funnel/funnel.js" defer></script>
