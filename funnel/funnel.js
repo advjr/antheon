@@ -7,7 +7,7 @@
     get: function (k) { try { return JSON.parse(sessionStorage.getItem(k)); } catch (e) { return null; } },
     set: function (k, v) { try { sessionStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
   };
-  var THANKS = 'tour-operator-crm-dashboard-thank-you.htm';
+  var THANKS = '/tour-operator-crm-dashboard-thank-you.htm';
 
   // ---------- Attribution: first-touch UTMs and referrer for this visit ----------
   var attr = store.get('antheon_funnel_attr');

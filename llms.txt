@@ -16,7 +16,7 @@
 
 ## Pages
 - [Home](https://www.antheonph.com/): what Antheon is, the four parts of a system, the five-step process, tools, industries, client work, video reviews, ways to engage, FAQ and contact.
-- [Tour operator CRM dashboard](https://www.antheonph.com/tour-operator-crm-dashboard.htm): one live screen for tour and travel businesses with six tabs (Overview, Pipeline, Departures, Travellers, Inbox, Insights), alerts, automations and a read-only AI assistant. Built for a tour company in Australia.
+- [Tour operator CRM dashboard](https://www.antheonph.com/tour-crm/): one live screen for tour and travel businesses with six tabs (Overview, Pipeline, Departures, Travellers, Inbox, Insights), alerts, automations and a read-only AI assistant. Built for a tour company in Australia.
 - [Clinic admin systems](https://www.antheonph.com/clinic-systems/): for dental and allied health clinics. Antheon maps how the front desk handles enquiries, bookings, reminders and follow-ups, then builds one connected system (website and forms, clinic CRM, automations, AI help) that works alongside practice software such as Cliniko, Nookal, Dentalhub, HotDoc and HealthEngine. Starts with a free Systems Audit at https://book.antheonph.com/.
 - [Projects](https://www.antheonph.com/projects/index.html): selected client builds.
 - [Blog](https://www.antheonph.com/blog/): field notes on CRMs, automation and AI.
@@ -31,4 +31,4 @@
 - LinkedIn: https://www.linkedin.com/company/antheonph/
 - Instagram: https://www.instagram.com/antheon_ph/
 - Book a free Systems Audit (pick a time, Google Meet): https://book.antheonph.com/
-- Or send a request: https://www.antheonph.com/tour-operator-crm-dashboard.htm#book or https://www.antheonph.com/#contact
+- Or send a request: https://www.antheonph.com/tour-crm/#book or https://www.antheonph.com/#contact

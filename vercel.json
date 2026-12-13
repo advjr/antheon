@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/tour-operator-crm-dashboard.htm", "destination": "/tour-crm/", "permanent": true },
+    { "source": "/tour-operator-crm-dashboard", "destination": "/tour-crm/", "permanent": true }
+  ]
+}

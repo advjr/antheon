@@ -4,7 +4,7 @@ Branch: `funnel/tour-operator-crm` (committed locally, **not pushed**).
 
 | File | What it is |
 |---|---|
-| `tour-operator-crm-dashboard.htm` | The funnel page (single goal: a Systems Audit request) |
+| `/tour-crm/` | The funnel page (single goal: a Systems Audit request) |
 | `tour-operator-crm-dashboard-thank-you.htm` | Thank-you page, fires `booking_complete`, `noindex` |
 | `funnel/funnel.css`, `funnel/funnel.js` | Funnel-only styles and behaviour. Everything else comes from `blog/blog.css` and `blog/blog.js` |
 | `funnel/sync_faq_schema.py` | Rebuilds the FAQPage JSON-LD from the visible FAQ. Run after any FAQ edit |
@@ -60,7 +60,7 @@ All yellow placeholders are resolved on both funnel pages.
 Search volumes are **unknown**: no keyword data source was used. Validate in Google Search Console or a keyword tool before investing in more pages.
 
 **Primary keyword:** `tour operator CRM dashboard`
-**Slug:** `/tour-operator-crm-dashboard.htm`. It matches the site's `.htm` convention, has lowercase hyphenated words and contains the exact primary keyword. It sits at the root so it reads as a service page rather than a blog post.
+**Slug:** `/tour-crm/`. It matches the site's `.htm` convention, has lowercase hyphenated words and contains the exact primary keyword. It sits at the root so it reads as a service page rather than a blog post.
 
 | Placement | Where it appears |
 |---|---|
@@ -68,7 +68,7 @@ Search volumes are **unknown**: no keyword data source was used. Validate in Goo
 | Meta description | "A custom tour operator CRM dashboard that puts bookings…" |
 | First paragraph | Quick Answer block |
 | H2 | "What is a tour operator CRM dashboard?" |
-| URL | /tour-operator-crm-dashboard.htm |
+| URL | /tour-crm/ |
 
 **Secondary keywords:** custom CRM for tour operators; tour company dashboard; booking management dashboard for tour operators; track tour bookings and payments in one place; WhatsApp and Instagram enquiries CRM.
 

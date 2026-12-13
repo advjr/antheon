@@ -1,6 +1,6 @@
 # Tour operator CRM dashboard: hero headline variants
 
-Page: `tour-operator-crm-dashboard.htm` (hero `<h1 id="hero-title">`). Keep the eyebrow, subhead, CTA and cover the same so the headline is the only change.
+Page: `/tour-crm/` (hero `<h1 id="hero-title">`). Keep the eyebrow, subhead, CTA and cover the same so the headline is the only change.
 
 | Variant | Headline | Angle |
 |---|---|---|
